@@ -956,6 +956,91 @@
   }
  },
  {
+  "id": 72113,
+  "date_gmt": "2026-11-27T11:37:54",
+  "link": "https://ukrainska-gromada.gov.ua/city-council/rishennya-pro-rozmishhennya-obyektiv-zovnishnoyi-reklamy.html",
+  "title": {
+   "rendered": "Рішення про розміщення об&#8217;єктів зовнішньої реклами"
+  },
+  "content": {
+   "rendered": "\n<div data-wp-interactive=\"core/file\" class=\"wp-block-file\"><object data-wp-bind--hidden=\"!state.hasPdfPreview\" hidden class=\"wp-block-file__embed\" data=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-88.pdf\" type=\"application/pdf\" style=\"width:100%;height:600px\" aria-label=\"Вставка ДОКУМЕНТ-001 (88)\"></object><a id=\"wp-block-file--media-657c4562-b6a7-45c1-ade8-7d7e80de19b8\" href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-88.pdf\">ДОКУМЕНТ-001 (88)</a><a href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-88.pdf\" class=\"wp-block-file__button wp-element-button\" download aria-describedby=\"wp-block-file--media-657c4562-b6a7-45c1-ade8-7d7e80de19b8\">Завантажити</a></div>\n",
+   "protected": false
+  },
+  "categories": [
+   134
+  ],
+  "_links": {
+   "self": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72113",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/post"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=72113"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 1,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72113/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 72115,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72113/revisions/72115"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media?parent=72113"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "category",
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/categories?post=72113"
+    },
+    {
+     "taxonomy": "post_tag",
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/tags?post=72113"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
   "id": 72078,
   "date_gmt": "2026-11-27T07:16:16",
   "link": "https://ukrainska-gromada.gov.ua/community/energozberezhennya-bagatokvartyrnyh-budynkiv-fakty-ta-systemna-robota.html",
@@ -1184,6 +1269,91 @@
        }
       ]
      }
+    }
+   ]
+  }
+ },
+ {
+  "id": 72101,
+  "date_gmt": "2026-11-26T11:26:18",
+  "link": "https://ukrainska-gromada.gov.ua/advertisements/rishennya-pro-vstanovlennya-pat-czentrenergo-dlya-trypilskoyi-tes-taryfiv-na-teplovu-energiyu.html",
+  "title": {
+   "rendered": "Рішення про встановлення ПАТ «Центренерго» для Трипільської ТЕС тарифів на теплову енергію"
+  },
+  "content": {
+   "rendered": "\n<div data-wp-interactive=\"core/file\" class=\"wp-block-file\"><object data-wp-bind--hidden=\"!state.hasPdfPreview\" hidden class=\"wp-block-file__embed\" data=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-78.pdf\" type=\"application/pdf\" style=\"width:100%;height:600px\" aria-label=\"Вставка ДОКУМЕНТ-001 (78)\"></object><a id=\"wp-block-file--media-dcc6baf4-35d3-49cd-93f5-512c9b911bb8\" href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-78.pdf\">ДОКУМЕНТ-001 (78)</a><a href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-78.pdf\" class=\"wp-block-file__button wp-element-button\" download aria-describedby=\"wp-block-file--media-dcc6baf4-35d3-49cd-93f5-512c9b911bb8\">Завантажити</a></div>\n\n\n\n<div data-wp-interactive=\"core/file\" class=\"wp-block-file\"><object data-wp-bind--hidden=\"!state.hasPdfPreview\" hidden class=\"wp-block-file__embed\" data=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-82.pdf\" type=\"application/pdf\" style=\"width:100%;height:600px\" aria-label=\"Вставка ДОКУМЕНТ-001 (82)\"></object><a id=\"wp-block-file--media-39ccfdff-cf36-41e8-9ecf-7f774eb33451\" href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-82.pdf\">ДОКУМЕНТ-001 (82)</a><a href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-82.pdf\" class=\"wp-block-file__button wp-element-button\" download aria-describedby=\"wp-block-file--media-39ccfdff-cf36-41e8-9ecf-7f774eb33451\">Завантажити</a></div>\n\n\n\n<div data-wp-interactive=\"core/file\" class=\"wp-block-file\"><object data-wp-bind--hidden=\"!state.hasPdfPreview\" hidden class=\"wp-block-file__embed\" data=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-79.pdf\" type=\"application/pdf\" style=\"width:100%;height:600px\" aria-label=\"Вставка ДОКУМЕНТ-001 (79)\"></object><a id=\"wp-block-file--media-5ef149db-96c3-4f2f-bc7e-017225bc7502\" href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-79.pdf\">ДОКУМЕНТ-001 (79)</a><a href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-79.pdf\" class=\"wp-block-file__button wp-element-button\" download aria-describedby=\"wp-block-file--media-5ef149db-96c3-4f2f-bc7e-017225bc7502\">Завантажити</a></div>\n\n\n\n<div data-wp-interactive=\"core/file\" class=\"wp-block-file\"><object data-wp-bind--hidden=\"!state.hasPdfPreview\" hidden class=\"wp-block-file__embed\" data=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-80.pdf\" type=\"application/pdf\" style=\"width:100%;height:600px\" aria-label=\"Вставка ДОКУМЕНТ-001 (80)\"></object><a id=\"wp-block-file--media-bb83fd3a-46f1-4205-99a8-e73f6ec26784\" href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-80.pdf\">ДОКУМЕНТ-001 (80)</a><a href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-80.pdf\" class=\"wp-block-file__button wp-element-button\" download aria-describedby=\"wp-block-file--media-bb83fd3a-46f1-4205-99a8-e73f6ec26784\">Завантажити</a></div>\n\n\n\n<div data-wp-interactive=\"core/file\" class=\"wp-block-file\"><object data-wp-bind--hidden=\"!state.hasPdfPreview\" hidden class=\"wp-block-file__embed\" data=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-85.pdf\" type=\"application/pdf\" style=\"width:100%;height:600px\" aria-label=\"Вставка ДОКУМЕНТ-001 (85)\"></object><a id=\"wp-block-file--media-c7a2f92e-1c0f-4c55-801d-fbd8cf53e4cd\" href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-85.pdf\">ДОКУМЕНТ-001 (85)</a><a href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-85.pdf\" class=\"wp-block-file__button wp-element-button\" download aria-describedby=\"wp-block-file--media-c7a2f92e-1c0f-4c55-801d-fbd8cf53e4cd\">Завантажити</a></div>\n\n\n\n<div data-wp-interactive=\"core/file\" class=\"wp-block-file\"><object data-wp-bind--hidden=\"!state.hasPdfPreview\" hidden class=\"wp-block-file__embed\" data=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-84.pdf\" type=\"application/pdf\" style=\"width:100%;height:600px\" aria-label=\"Вставка ДОКУМЕНТ-001 (84)\"></object><a id=\"wp-block-file--media-8b64fd88-d445-4bf8-bafc-081392c610de\" href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-84.pdf\">ДОКУМЕНТ-001 (84)</a><a href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-84.pdf\" class=\"wp-block-file__button wp-element-button\" download aria-describedby=\"wp-block-file--media-8b64fd88-d445-4bf8-bafc-081392c610de\">Завантажити</a></div>\n\n\n\n<div data-wp-interactive=\"core/file\" class=\"wp-block-file\"><object data-wp-bind--hidden=\"!state.hasPdfPreview\" hidden class=\"wp-block-file__embed\" data=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-83.pdf\" type=\"application/pdf\" style=\"width:100%;height:600px\" aria-label=\"Вставка ДОКУМЕНТ-001 (83)\"></object><a id=\"wp-block-file--media-ac40c07c-2cf9-43fd-ab89-08f851a50b66\" href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-83.pdf\">ДОКУМЕНТ-001 (83)</a><a href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-83.pdf\" class=\"wp-block-file__button wp-element-button\" download aria-describedby=\"wp-block-file--media-ac40c07c-2cf9-43fd-ab89-08f851a50b66\">Завантажити</a></div>\n\n\n\n<div data-wp-interactive=\"core/file\" class=\"wp-block-file\"><object data-wp-bind--hidden=\"!state.hasPdfPreview\" hidden class=\"wp-block-file__embed\" data=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-86-1.pdf\" type=\"application/pdf\" style=\"width:100%;height:600px\" aria-label=\"Вставка ДОКУМЕНТ-001 (86)\"></object><a id=\"wp-block-file--media-83c31112-b2a8-4515-aa96-c9be07b11c00\" href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-86-1.pdf\">ДОКУМЕНТ-001 (86)</a><a href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-86-1.pdf\" class=\"wp-block-file__button wp-element-button\" download aria-describedby=\"wp-block-file--media-83c31112-b2a8-4515-aa96-c9be07b11c00\">Завантажити</a></div>\n\n\n\n<div data-wp-interactive=\"core/file\" class=\"wp-block-file\"><object data-wp-bind--hidden=\"!state.hasPdfPreview\" hidden class=\"wp-block-file__embed\" data=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-81.pdf\" type=\"application/pdf\" style=\"width:100%;height:600px\" aria-label=\"Вставка ДОКУМЕНТ-001 (81)\"></object><a id=\"wp-block-file--media-15564f04-a5d9-4960-897b-43687463fd42\" href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-81.pdf\">ДОКУМЕНТ-001 (81)</a><a href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-81.pdf\" class=\"wp-block-file__button wp-element-button\" download aria-describedby=\"wp-block-file--media-15564f04-a5d9-4960-897b-43687463fd42\">Завантажити</a></div>\n",
+   "protected": false
+  },
+  "categories": [
+   93
+  ],
+  "_links": {
+   "self": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72101",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/post"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=72101"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 1,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72101/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 72112,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72101/revisions/72112"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media?parent=72101"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "category",
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/categories?post=72101"
+    },
+    {
+     "taxonomy": "post_tag",
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/tags?post=72101"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
     }
    ]
   }
@@ -5804,472 +5974,6 @@
         "post_type": "post",
         "id": 71933,
         "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71933"
-       }
-      ],
-      "curies": [
-       {
-        "name": "wp",
-        "href": "https://api.w.org/{rel}",
-        "templated": true
-       }
-      ]
-     }
-    }
-   ]
-  }
- },
- {
-  "id": 71930,
-  "date_gmt": "2026-11-09T08:17:50",
-  "link": "https://ukrainska-gromada.gov.ua/community/zbij-u-roboti-derzhavnogo-reyestru-poshkodzhenogo-ta-znyshhenogo-majna-kudy-zvertatysya.html",
-  "title": {
-   "rendered": "Збій у роботі Державного реєстру пошкодженого та знищеного майна: куди звертатися?"
-  },
-  "content": {
-   "rendered": "\n<p class=\"wp-block-paragraph\">Наразі тимчасово не працює Державний реєстр пошкодженого та знищеного майна. У зв’язку з цим члени комісії з розгляду питань щодо надання компенсації за програмою «єВідновлення» тимчасово не мають технічної можливості переглядати електронні заявки жителів громади.</p>\n\n\n\n<p class=\"wp-block-paragraph\">У разі необхідності просимо жителів, які подали заявки на отримання компенсації за пошкоджене майно, телефонувати за номером:  +38 095 313 51 65</p>\n\n\n\n<p class=\"wp-block-paragraph\">Про відновлення роботи реєстру буде повідомлено додатково!</p>\n",
-   "protected": false
-  },
-  "categories": [
-   17
-  ],
-  "_links": {
-   "self": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71930",
-     "targetHints": {
-      "allow": [
-       "GET"
-      ]
-     }
-    }
-   ],
-   "collection": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts"
-    }
-   ],
-   "about": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/post"
-    }
-   ],
-   "author": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
-    }
-   ],
-   "replies": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=71930"
-    }
-   ],
-   "version-history": [
-    {
-     "count": 1,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71930/revisions"
-    }
-   ],
-   "predecessor-version": [
-    {
-     "id": 71932,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71930/revisions/71932"
-    }
-   ],
-   "wp:featuredmedia": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/71931"
-    }
-   ],
-   "wp:attachment": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media?parent=71930"
-    }
-   ],
-   "wp:term": [
-    {
-     "taxonomy": "category",
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/categories?post=71930"
-    },
-    {
-     "taxonomy": "post_tag",
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/tags?post=71930"
-    }
-   ],
-   "curies": [
-    {
-     "name": "wp",
-     "href": "https://api.w.org/{rel}",
-     "templated": true
-    }
-   ]
-  },
-  "_embedded": {
-   "wp:featuredmedia": [
-    {
-     "id": 71931,
-     "date": "2026-11-09T10:17:41",
-     "slug": "servisy-ievidnovlennia-ta-reiestr-poshkodzhenoho-ta-znyshchenoho-maina-tymchasovo-ne-pratsiuiut",
-     "type": "attachment",
-     "link": "https://ukrainska-gromada.gov.ua/community/zbij-u-roboti-derzhavnogo-reyestru-poshkodzhenogo-ta-znyshhenogo-majna-kudy-zvertatysya.html/attachment/servisy-ievidnovlennia-ta-reiestr-poshkodzhenoho-ta-znyshchenoho-maina-tymchasovo-ne-pratsiuiut",
-     "title": {
-      "rendered": "servisy-ievidnovlennia-ta-reiestr-poshkodzhenoho-ta-znyshchenoho-maina-tymchasovo-ne-pratsiuiut"
-     },
-     "author": 5,
-     "featured_media": 0,
-     "caption": {
-      "rendered": ""
-     },
-     "alt_text": "",
-     "media_type": "image",
-     "mime_type": "image/webp",
-     "media_details": {
-      "width": 836,
-      "height": 540,
-      "file": "2026/11/servisy-ievidnovlennia-ta-reiestr-poshkodzhenoho-ta-znyshchenoho-maina-tymchasovo-ne-pratsiuiut.webp",
-      "filesize": 59510,
-      "sizes": {
-       "medium": {
-        "file": "servisy-ievidnovlennia-ta-reiestr-poshkodzhenoho-ta-znyshchenoho-maina-tymchasovo-ne-pratsiuiut-300x194.webp",
-        "width": 300,
-        "height": 194,
-        "filesize": 13224,
-        "mime_type": "image/webp",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71930.webp"
-       },
-       "thumbnail": {
-        "file": "servisy-ievidnovlennia-ta-reiestr-poshkodzhenoho-ta-znyshchenoho-maina-tymchasovo-ne-pratsiuiut-150x150.webp",
-        "width": 150,
-        "height": 150,
-        "filesize": 6662,
-        "mime_type": "image/webp",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71930.webp"
-       },
-       "medium_large": {
-        "file": "servisy-ievidnovlennia-ta-reiestr-poshkodzhenoho-ta-znyshchenoho-maina-tymchasovo-ne-pratsiuiut-768x496.webp",
-        "width": 768,
-        "height": 496,
-        "filesize": 49930,
-        "mime_type": "image/webp",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71930.webp"
-       },
-       "egovt_portfolio_thumb": {
-        "file": "servisy-ievidnovlennia-ta-reiestr-poshkodzhenoho-ta-znyshchenoho-maina-tymchasovo-ne-pratsiuiut-600x388.webp",
-        "width": 600,
-        "height": 388,
-        "filesize": 35414,
-        "mime_type": "image/webp",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71930.webp"
-       },
-       "egovt_blog_thumb": {
-        "file": "servisy-ievidnovlennia-ta-reiestr-poshkodzhenoho-ta-znyshchenoho-maina-tymchasovo-ne-pratsiuiut-560x362.webp",
-        "width": 560,
-        "height": 362,
-        "filesize": 31944,
-        "mime_type": "image/webp",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71930.webp"
-       },
-       "full": {
-        "file": "servisy-ievidnovlennia-ta-reiestr-poshkodzhenoho-ta-znyshchenoho-maina-tymchasovo-ne-pratsiuiut.webp",
-        "width": 836,
-        "height": 540,
-        "mime_type": "image/webp",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71930.webp"
-       }
-      },
-      "image_meta": {
-       "aperture": "0",
-       "credit": "",
-       "camera": "",
-       "caption": "",
-       "created_timestamp": "0",
-       "copyright": "",
-       "focal_length": "0",
-       "iso": "0",
-       "shutter_speed": "0",
-       "title": "",
-       "orientation": "0",
-       "keywords": [],
-       "alt": ""
-      }
-     },
-     "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71930.webp",
-     "_links": {
-      "self": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/71931",
-        "targetHints": {
-         "allow": [
-          "GET"
-         ]
-        }
-       }
-      ],
-      "collection": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media"
-       }
-      ],
-      "about": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/attachment"
-       }
-      ],
-      "author": [
-       {
-        "embeddable": true,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
-       }
-      ],
-      "replies": [
-       {
-        "embeddable": true,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=71931"
-       }
-      ],
-      "wp:attached-to": [
-       {
-        "embeddable": true,
-        "post_type": "post",
-        "id": 71930,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71930"
-       }
-      ],
-      "curies": [
-       {
-        "name": "wp",
-        "href": "https://api.w.org/{rel}",
-        "templated": true
-       }
-      ]
-     }
-    }
-   ]
-  }
- },
- {
-  "id": 71927,
-  "date_gmt": "2026-11-09T08:15:06",
-  "link": "https://ukrainska-gromada.gov.ua/community/shanovni-praczivnyky-kultury-mytczi-ta-majstry-narodnogo-mystecztva.html",
-  "title": {
-   "rendered": "Шановні працівники культури, митці та майстри народного мистецтва!"
-  },
-  "content": {
-   "rendered": "\n<p class=\"wp-block-paragraph\"><strong><em>Прийміть найщиріші вітання з професійним святом! У часи, коли ворог намагається знищити нашу ідентичність, ваша праця є надзвичайно важливою. Ви – вартові духовності, берегині та берегарі народних традицій, ті, хто перетворює біль і тривогу на силу, а тишу музеїв та сцен — на голос незламної України.</em> </strong></p>\n\n\n\n<p class=\"wp-block-paragraph\"><em>Дякуємо вам за кожен концерт, за збережені експонати, за вивчену з дітьми пісню, за вишиту нитку і за віру в майбутнє. Бажаємо вам невичерпного натхнення, міцного здоров’я, родинного затишку та найголовнішого — мирного неба й спільної Перемоги! </em></p>\n\n\n\n<p class=\"wp-block-paragraph\"><em>Слава українській культурі!</em></p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n",
-   "protected": false
-  },
-  "categories": [
-   17
-  ],
-  "_links": {
-   "self": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71927",
-     "targetHints": {
-      "allow": [
-       "GET"
-      ]
-     }
-    }
-   ],
-   "collection": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts"
-    }
-   ],
-   "about": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/post"
-    }
-   ],
-   "author": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
-    }
-   ],
-   "replies": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=71927"
-    }
-   ],
-   "version-history": [
-    {
-     "count": 1,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71927/revisions"
-    }
-   ],
-   "predecessor-version": [
-    {
-     "id": 71929,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71927/revisions/71929"
-    }
-   ],
-   "wp:featuredmedia": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/71928"
-    }
-   ],
-   "wp:attachment": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media?parent=71927"
-    }
-   ],
-   "wp:term": [
-    {
-     "taxonomy": "category",
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/categories?post=71927"
-    },
-    {
-     "taxonomy": "post_tag",
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/tags?post=71927"
-    }
-   ],
-   "curies": [
-    {
-     "name": "wp",
-     "href": "https://api.w.org/{rel}",
-     "templated": true
-    }
-   ]
-  },
-  "_embedded": {
-   "wp:featuredmedia": [
-    {
-     "id": 71928,
-     "date": "2026-11-09T10:14:58",
-     "slug": "01002vf2-e05a",
-     "type": "attachment",
-     "link": "https://ukrainska-gromada.gov.ua/community/shanovni-praczivnyky-kultury-mytczi-ta-majstry-narodnogo-mystecztva.html/attachment/01002vf2-e05a",
-     "title": {
-      "rendered": "01002vf2-e05a"
-     },
-     "author": 5,
-     "featured_media": 0,
-     "caption": {
-      "rendered": ""
-     },
-     "alt_text": "",
-     "media_type": "image",
-     "mime_type": "image/jpeg",
-     "media_details": {
-      "width": 1024,
-      "height": 618,
-      "file": "2026/11/01002vf2-e05a.jpeg",
-      "filesize": 619263,
-      "sizes": {
-       "medium": {
-        "file": "01002vf2-e05a-300x181.jpeg",
-        "width": 300,
-        "height": 181,
-        "filesize": 20595,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71927.jpg"
-       },
-       "thumbnail": {
-        "file": "01002vf2-e05a-150x150.jpeg",
-        "width": 150,
-        "height": 150,
-        "filesize": 9828,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71927.jpg"
-       },
-       "medium_large": {
-        "file": "01002vf2-e05a-768x464.jpeg",
-        "width": 768,
-        "height": 464,
-        "filesize": 81253,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71927.jpg"
-       },
-       "egovt_portfolio_thumb": {
-        "file": "01002vf2-e05a-600x362.jpeg",
-        "width": 600,
-        "height": 362,
-        "filesize": 57193,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71927.jpg"
-       },
-       "egovt_blog_thumb": {
-        "file": "01002vf2-e05a-560x338.jpeg",
-        "width": 560,
-        "height": 338,
-        "filesize": 52122,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71927.jpg"
-       },
-       "full": {
-        "file": "01002vf2-e05a.jpeg",
-        "width": 1024,
-        "height": 618,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71927.jpg"
-       }
-      },
-      "image_meta": {
-       "aperture": "0",
-       "credit": "",
-       "camera": "",
-       "caption": "",
-       "created_timestamp": "0",
-       "copyright": "",
-       "focal_length": "0",
-       "iso": "0",
-       "shutter_speed": "0",
-       "title": "",
-       "orientation": "0",
-       "keywords": [],
-       "alt": ""
-      }
-     },
-     "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71927.jpg",
-     "_links": {
-      "self": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/71928",
-        "targetHints": {
-         "allow": [
-          "GET"
-         ]
-        }
-       }
-      ],
-      "collection": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media"
-       }
-      ],
-      "about": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/attachment"
-       }
-      ],
-      "author": [
-       {
-        "embeddable": true,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
-       }
-      ],
-      "replies": [
-       {
-        "embeddable": true,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=71928"
-       }
-      ],
-      "wp:attached-to": [
-       {
-        "embeddable": true,
-        "post_type": "post",
-        "id": 71927,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71927"
        }
       ],
       "curies": [
