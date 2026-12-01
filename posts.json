@@ -1,5 +1,238 @@
 [
  {
+  "id": 72088,
+  "date_gmt": "2026-12-01T11:16:57",
+  "link": "https://ukrainska-gromada.gov.ua/community/35-ta-richnyczya-provedennya-vseukrayinskogo-referendumu-na-pidtverdzhennya-akta-progoloshennya-nezalezhnosti-ukrayiny.html",
+  "title": {
+   "rendered": "35-та річниця проведення Всеукраїнського референдуму на підтвердження Акта проголошення незалежності України"
+  },
+  "content": {
+   "rendered": "\n<p class=\"wp-block-paragraph\">01 грудня виповнюється 35-та річниця проведення Всеукраїнського референдуму на підтвердження Акта проголошення незалежності України, ухваленого Верховною Радою 24 серпня 1991 року. Це загальнонародне волевиявлення остаточно легітимізувало відновлення державної незалежності України та стало вирішальною подією в ліквідації СРСР.<br></p>\n\n\n\n<p class=\"wp-block-paragraph\">Результати референдуму відкрили шлях до швидкого визнання світом незалежності України. Сьогодні у Війні за Незалежність, коли російський імперський реваншизм загрожує самому існуванню суверенної самостійної держави, українці знову вимушені виборювати право на незалежність від Москви.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Інформаційні матеріали Українського інституту національної пам&#8217;яті до 35-річчя Всеукраїнського референдуму 1 грудня 1991 року: </p>\n\n\n\n<div data-wp-interactive=\"core/file\" class=\"wp-block-file\"><object data-wp-bind--hidden=\"!state.hasPdfPreview\" hidden class=\"wp-block-file__embed\" data=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/im-uinp-referendum-1-grudnya.pdf\" type=\"application/pdf\" style=\"width:100%;height:600px\" aria-label=\"Вставка ІМ УІНП референдум 1 грудня\"></object><a id=\"wp-block-file--media-aae4d745-a269-421f-87b6-2cbaf467b535\" href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/im-uinp-referendum-1-grudnya.pdf\">ІМ УІНП референдум 1 грудня</a><a href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/im-uinp-referendum-1-grudnya.pdf\" class=\"wp-block-file__button wp-element-button\" download aria-describedby=\"wp-block-file--media-aae4d745-a269-421f-87b6-2cbaf467b535\">Завантажити</a></div>\n",
+   "protected": false
+  },
+  "categories": [
+   17
+  ],
+  "_links": {
+   "self": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72088",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/post"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=72088"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 1,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72088/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 72091,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72088/revisions/72091"
+    }
+   ],
+   "wp:featuredmedia": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/72090"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media?parent=72088"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "category",
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/categories?post=72088"
+    },
+    {
+     "taxonomy": "post_tag",
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/tags?post=72088"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  },
+  "_embedded": {
+   "wp:featuredmedia": [
+    {
+     "id": 72090,
+     "date": "2026-12-01T13:16:47",
+     "slug": "thumb_526367_800_600_0_0_auto",
+     "type": "attachment",
+     "link": "https://ukrainska-gromada.gov.ua/community/35-ta-richnyczya-provedennya-vseukrayinskogo-referendumu-na-pidtverdzhennya-akta-progoloshennya-nezalezhnosti-ukrayiny.html/attachment/thumb_526367_800_600_0_0_auto",
+     "title": {
+      "rendered": "thumb_526367_800_600_0_0_auto"
+     },
+     "author": 5,
+     "featured_media": 0,
+     "caption": {
+      "rendered": ""
+     },
+     "alt_text": "",
+     "media_type": "image",
+     "mime_type": "image/jpeg",
+     "media_details": {
+      "width": 800,
+      "height": 446,
+      "file": "2026/12/thumb_526367_800_600_0_0_auto.jpeg",
+      "filesize": 55628,
+      "sizes": {
+       "medium": {
+        "file": "thumb_526367_800_600_0_0_auto-300x167.jpeg",
+        "width": 300,
+        "height": 167,
+        "filesize": 8094,
+        "mime_type": "image/jpeg",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72088.jpg"
+       },
+       "thumbnail": {
+        "file": "thumb_526367_800_600_0_0_auto-150x150.jpeg",
+        "width": 150,
+        "height": 150,
+        "filesize": 6587,
+        "mime_type": "image/jpeg",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72088.jpg"
+       },
+       "medium_large": {
+        "file": "thumb_526367_800_600_0_0_auto-768x428.jpeg",
+        "width": 768,
+        "height": 428,
+        "filesize": 34771,
+        "mime_type": "image/jpeg",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72088.jpg"
+       },
+       "egovt_portfolio_thumb": {
+        "file": "thumb_526367_800_600_0_0_auto-600x335.jpeg",
+        "width": 600,
+        "height": 335,
+        "filesize": 23746,
+        "mime_type": "image/jpeg",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72088.jpg"
+       },
+       "egovt_blog_thumb": {
+        "file": "thumb_526367_800_600_0_0_auto-560x312.jpeg",
+        "width": 560,
+        "height": 312,
+        "filesize": 21572,
+        "mime_type": "image/jpeg",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72088.jpg"
+       },
+       "full": {
+        "file": "thumb_526367_800_600_0_0_auto.jpeg",
+        "width": 800,
+        "height": 446,
+        "mime_type": "image/jpeg",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72088.jpg"
+       }
+      },
+      "image_meta": {
+       "aperture": "0",
+       "credit": "",
+       "camera": "",
+       "caption": "",
+       "created_timestamp": "0",
+       "copyright": "",
+       "focal_length": "0",
+       "iso": "0",
+       "shutter_speed": "0",
+       "title": "",
+       "orientation": "0",
+       "keywords": [],
+       "alt": ""
+      }
+     },
+     "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72088.jpg",
+     "_links": {
+      "self": [
+       {
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/72090",
+        "targetHints": {
+         "allow": [
+          "GET"
+         ]
+        }
+       }
+      ],
+      "collection": [
+       {
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media"
+       }
+      ],
+      "about": [
+       {
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/attachment"
+       }
+      ],
+      "author": [
+       {
+        "embeddable": true,
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
+       }
+      ],
+      "replies": [
+       {
+        "embeddable": true,
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=72090"
+       }
+      ],
+      "wp:attached-to": [
+       {
+        "embeddable": true,
+        "post_type": "post",
+        "id": 72088,
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72088"
+       }
+      ],
+      "curies": [
+       {
+        "name": "wp",
+        "href": "https://api.w.org/{rel}",
+        "templated": true
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
   "id": 72068,
   "date_gmt": "2026-11-28T12:02:00",
   "link": "https://ukrainska-gromada.gov.ua/community/informuyemo-pro-potochnyj-stan-robit-z-vidnovlennya-elektropostachannya.html",
@@ -951,6 +1184,91 @@
        }
       ]
      }
+    }
+   ]
+  }
+ },
+ {
+  "id": 72092,
+  "date_gmt": "2026-11-26T11:19:46",
+  "link": "https://ukrainska-gromada.gov.ua/advertisements/rishennya-pro-vstanovlennya-tov-teplo-rozvytok-taryfiv-na-teplovu-energiyu.html",
+  "title": {
+   "rendered": "Рішення про встановлення ТОВ «ТЕПЛО РОЗВИТОК» тарифів на теплову енергію"
+  },
+  "content": {
+   "rendered": "\n<div data-wp-interactive=\"core/file\" class=\"wp-block-file\"><object data-wp-bind--hidden=\"!state.hasPdfPreview\" hidden class=\"wp-block-file__embed\" data=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-72.pdf\" type=\"application/pdf\" style=\"width:100%;height:600px\" aria-label=\"Вставка ДОКУМЕНТ-001 (72)\"></object><a id=\"wp-block-file--media-f0328864-0b46-4634-ad89-9869e69fd9e0\" href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-72.pdf\">ДОКУМЕНТ-001 (72)</a><a href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-72.pdf\" class=\"wp-block-file__button wp-element-button\" download aria-describedby=\"wp-block-file--media-f0328864-0b46-4634-ad89-9869e69fd9e0\">Завантажити</a></div>\n\n\n\n<div data-wp-interactive=\"core/file\" class=\"wp-block-file\"><object data-wp-bind--hidden=\"!state.hasPdfPreview\" hidden class=\"wp-block-file__embed\" data=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-73.pdf\" type=\"application/pdf\" style=\"width:100%;height:600px\" aria-label=\"Вставка ДОКУМЕНТ-001 (73)\"></object><a id=\"wp-block-file--media-f8800863-93bc-4a55-b4c4-cfd3a80fd903\" href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-73.pdf\">ДОКУМЕНТ-001 (73)</a><a href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-73.pdf\" class=\"wp-block-file__button wp-element-button\" download aria-describedby=\"wp-block-file--media-f8800863-93bc-4a55-b4c4-cfd3a80fd903\">Завантажити</a></div>\n\n\n\n<div data-wp-interactive=\"core/file\" class=\"wp-block-file\"><object data-wp-bind--hidden=\"!state.hasPdfPreview\" hidden class=\"wp-block-file__embed\" data=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-74.pdf\" type=\"application/pdf\" style=\"width:100%;height:600px\" aria-label=\"Вставка ДОКУМЕНТ-001 (74)\"></object><a id=\"wp-block-file--media-78a2012e-b76e-48c9-aa57-5736d3ac445d\" href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-74.pdf\">ДОКУМЕНТ-001 (74)</a><a href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-74.pdf\" class=\"wp-block-file__button wp-element-button\" download aria-describedby=\"wp-block-file--media-78a2012e-b76e-48c9-aa57-5736d3ac445d\">Завантажити</a></div>\n\n\n\n<div data-wp-interactive=\"core/file\" class=\"wp-block-file\"><object data-wp-bind--hidden=\"!state.hasPdfPreview\" hidden class=\"wp-block-file__embed\" data=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-75.pdf\" type=\"application/pdf\" style=\"width:100%;height:600px\" aria-label=\"Вставка ДОКУМЕНТ-001 (75)\"></object><a id=\"wp-block-file--media-f19df428-abf3-4c18-849d-516cbf386020\" href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-75.pdf\">ДОКУМЕНТ-001 (75)</a><a href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-75.pdf\" class=\"wp-block-file__button wp-element-button\" download aria-describedby=\"wp-block-file--media-f19df428-abf3-4c18-849d-516cbf386020\">Завантажити</a></div>\n\n\n\n<div data-wp-interactive=\"core/file\" class=\"wp-block-file\"><object data-wp-bind--hidden=\"!state.hasPdfPreview\" hidden class=\"wp-block-file__embed\" data=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-77.pdf\" type=\"application/pdf\" style=\"width:100%;height:600px\" aria-label=\"Вставка ДОКУМЕНТ-001 (77)\"></object><a id=\"wp-block-file--media-5d7fc1d7-ee2e-4a42-893d-db6175fc06dd\" href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-77.pdf\">ДОКУМЕНТ-001 (77)</a><a href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-77.pdf\" class=\"wp-block-file__button wp-element-button\" download aria-describedby=\"wp-block-file--media-5d7fc1d7-ee2e-4a42-893d-db6175fc06dd\">Завантажити</a></div>\n",
+   "protected": false
+  },
+  "categories": [
+   93
+  ],
+  "_links": {
+   "self": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72092",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/post"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=72092"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 1,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72092/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 72100,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72092/revisions/72100"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media?parent=72092"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "category",
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/categories?post=72092"
+    },
+    {
+     "taxonomy": "post_tag",
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/tags?post=72092"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
     }
    ]
   }
@@ -5952,480 +6270,6 @@
         "post_type": "post",
         "id": 71927,
         "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71927"
-       }
-      ],
-      "curies": [
-       {
-        "name": "wp",
-        "href": "https://api.w.org/{rel}",
-        "templated": true
-       }
-      ]
-     }
-    }
-   ]
-  }
- },
- {
-  "id": 71919,
-  "date_gmt": "2026-11-06T11:58:29",
-  "link": "https://ukrainska-gromada.gov.ua/community/sytuacziya-z-elektropostachannyam-u-mezhah-ukrayinskoyi-gromady.html",
-  "title": {
-   "rendered": "Ситуація з електропостачанням у межах Української громади"
-  },
-  "content": {
-   "rendered": "\n<p class=\"wp-block-paragraph\">Першопричиною відсутності електроенергії на одній чи декількох фазах у житловому будинку є тривалі атаки рф на обʼєкти енергетики, через що графіки не діють та застосовуються екстрені чи аварійні відключення.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Основна причина, чому будинок/квартира після відновлення залишається без електропостачання &#8211; перевантаження мереж на ТП, а не внутрішні поломки електрощитових будинку.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Наразі відбувається чітка координація дій між КП ПОЖ Української міської ради та ДТЕК. Уся інформація про тривалі відключення передається безпосередньо в оперативний спецканал. У ньому напряму взаємодіють представники Київської ОВА, КП «ПОЖ», виконавчого комітету та ДТЕК для максимально швидкого реагування та, за технічних можливостей, направлення аварійних бригад за відповідними адресами.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Просимо з розумінням поставитися до ситуації та за наявності світла максимально обмежувати використання потужних електроприладів, щоб зменшити навантаження на мережу.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong> Оперативні контакти:</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Колл-центр ДТЕК:</p>\n\n\n\n<p class=\"wp-block-paragraph\">&#8211; 0 800 400 740 (безкоштовно зі стаціонарних та мобільних)</p>\n\n\n\n<p class=\"wp-block-paragraph\">&#8211; 38 (044) 459 07 40 (багатоканальний)</p>\n\n\n\n<p class=\"wp-block-paragraph\">Графіки: <a href=\"https://www.dtek-krem.com.ua/ua?fbclid=IwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFZdXlvcWJrNzcwdUc3ZHFlc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH8BNNPf9cyd1WhqPEgGl6f7j7xUI36Ei7umC_qG4LNdu2diPsHBtsKu_XX1P_aem_v-gKEcEW0pmXh0YvzqxwJQ\" rel=\"noopener\" target=\"_blank\">https://www.dtek-krem.com.ua/ua</a></p>\n\n\n\n<p class=\"wp-block-paragraph\">Диспетчерська ПОЖ:</p>\n\n\n\n<p class=\"wp-block-paragraph\">&#8211; 098 893 2313</p>\n\n\n\n<p class=\"wp-block-paragraph\">&#8211; 095 184 84 98</p>\n\n\n\n<p class=\"wp-block-paragraph\">Колл-центр УМР:</p>\n\n\n\n<p class=\"wp-block-paragraph\">&#8211; 097 469 26 29.</p>\n",
-   "protected": false
-  },
-  "categories": [
-   17
-  ],
-  "_links": {
-   "self": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71919",
-     "targetHints": {
-      "allow": [
-       "GET"
-      ]
-     }
-    }
-   ],
-   "collection": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts"
-    }
-   ],
-   "about": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/post"
-    }
-   ],
-   "author": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
-    }
-   ],
-   "replies": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=71919"
-    }
-   ],
-   "version-history": [
-    {
-     "count": 1,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71919/revisions"
-    }
-   ],
-   "predecessor-version": [
-    {
-     "id": 71921,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71919/revisions/71921"
-    }
-   ],
-   "wp:featuredmedia": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/71920"
-    }
-   ],
-   "wp:attachment": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media?parent=71919"
-    }
-   ],
-   "wp:term": [
-    {
-     "taxonomy": "category",
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/categories?post=71919"
-    },
-    {
-     "taxonomy": "post_tag",
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/tags?post=71919"
-    }
-   ],
-   "curies": [
-    {
-     "name": "wp",
-     "href": "https://api.w.org/{rel}",
-     "templated": true
-    }
-   ]
-  },
-  "_embedded": {
-   "wp:featuredmedia": [
-    {
-     "id": 71920,
-     "date": "2026-11-06T13:58:15",
-     "slug": "17919169006ae9aca93991d_image",
-     "type": "attachment",
-     "link": "https://ukrainska-gromada.gov.ua/community/sytuacziya-z-elektropostachannyam-u-mezhah-ukrayinskoyi-gromady.html/attachment/17919169006ae9aca93991d_image",
-     "title": {
-      "rendered": "17919169006ae9aca93991d_image"
-     },
-     "author": 5,
-     "featured_media": 0,
-     "caption": {
-      "rendered": ""
-     },
-     "alt_text": "",
-     "media_type": "image",
-     "mime_type": "image/png",
-     "media_details": {
-      "width": 797,
-      "height": 459,
-      "file": "2026/11/17919169006ae9aca93991d_image.png",
-      "filesize": 583154,
-      "sizes": {
-       "medium": {
-        "file": "17919169006ae9aca93991d_image-300x173.png",
-        "width": 300,
-        "height": 173,
-        "filesize": 79786,
-        "mime_type": "image/png",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71919.png"
-       },
-       "thumbnail": {
-        "file": "17919169006ae9aca93991d_image-150x150.png",
-        "width": 150,
-        "height": 150,
-        "filesize": 37005,
-        "mime_type": "image/png",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71919.png"
-       },
-       "medium_large": {
-        "file": "17919169006ae9aca93991d_image-768x442.png",
-        "width": 768,
-        "height": 442,
-        "filesize": 421399,
-        "mime_type": "image/png",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71919.png"
-       },
-       "egovt_portfolio_thumb": {
-        "file": "17919169006ae9aca93991d_image-600x346.png",
-        "width": 600,
-        "height": 346,
-        "filesize": 279024,
-        "mime_type": "image/png",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71919.png"
-       },
-       "egovt_blog_thumb": {
-        "file": "17919169006ae9aca93991d_image-560x323.png",
-        "width": 560,
-        "height": 323,
-        "filesize": 248133,
-        "mime_type": "image/png",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71919.png"
-       },
-       "full": {
-        "file": "17919169006ae9aca93991d_image.png",
-        "width": 797,
-        "height": 459,
-        "mime_type": "image/png",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71919.png"
-       }
-      },
-      "image_meta": {
-       "aperture": "0",
-       "credit": "",
-       "camera": "",
-       "caption": "",
-       "created_timestamp": "0",
-       "copyright": "",
-       "focal_length": "0",
-       "iso": "0",
-       "shutter_speed": "0",
-       "title": "",
-       "orientation": "0",
-       "keywords": [],
-       "alt": ""
-      }
-     },
-     "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71919.png",
-     "_links": {
-      "self": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/71920",
-        "targetHints": {
-         "allow": [
-          "GET"
-         ]
-        }
-       }
-      ],
-      "collection": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media"
-       }
-      ],
-      "about": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/attachment"
-       }
-      ],
-      "author": [
-       {
-        "embeddable": true,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
-       }
-      ],
-      "replies": [
-       {
-        "embeddable": true,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=71920"
-       }
-      ],
-      "wp:attached-to": [
-       {
-        "embeddable": true,
-        "post_type": "post",
-        "id": 71919,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71919"
-       }
-      ],
-      "curies": [
-       {
-        "name": "wp",
-        "href": "https://api.w.org/{rel}",
-        "templated": true
-       }
-      ]
-     }
-    }
-   ]
-  }
- },
- {
-  "id": 71916,
-  "date_gmt": "2026-11-06T09:02:27",
-  "link": "https://ukrainska-gromada.gov.ua/community/startuvav-konkurs-grantiv-prezydenta-ukrayiny-dlya-molodi-z-malyh-terytorialnyh-gromad-na-2027-rik.html",
-  "title": {
-   "rendered": "Стартував конкурс грантів Президента України для молоді з малих територіальних громад на 2027 рік!"
-  },
-  "content": {
-   "rendered": "\n<p class=\"wp-block-paragraph\">Маєте ідею, яка допоможе вашій громаді стати сильнішою? Отримайте <strong>від 50 000 до 200 000 грн</strong> на її реалізацію.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Міністерство молоді та спорту України та Український молодіжний фонд оголошують конкурс для молоді з територіальних громад із населенням <strong>до 10 тисяч жителів</strong>.</p>\n\n\n\n<p class=\"wp-block-paragraph\"> <strong>Прийом заявок &#8211; з 2 листопада до 2 грудня 2026 року.</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Хто може взяти участь?</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Молоді люди віком <strong>14–35 років</strong>, які проживають у відповідній громаді. На момент подання заявки учаснику має виповнитися щонайменше 14 років, а на момент завершення проєкту &#8211; бути не більше 35 років.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Обов’язкова умова &#8211; чинна реєстрація місця проживання або облік внутрішньо переміщеної особи в громаді щонайменше протягом року до оголошення конкурсу. Неповнолітнім потрібна письмова згода законних представників на участь, отримання та використання гранту.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Які ідеї можуть отримати підтримку?</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">• Культурні, освітні, екологічні, волонтерські, соціальні, безпекові та інклюзивні ініціативи.</p>\n\n\n\n<p class=\"wp-block-paragraph\">• Розвиток неформальної освіти, молодіжної участі, лідерства та громадянської активності.</p>\n\n\n\n<p class=\"wp-block-paragraph\">• Створення або розвиток молодіжних просторів, ініціативних груп, сервісів і місцевих мереж підтримки молоді.</p>\n\n\n\n<p class=\"wp-block-paragraph\">• Підтримка молодих родин, відновлення молодих ветеранів і ветеранок, адаптація внутрішньо переміщених осіб у нових громадах.</p>\n\n\n\n<p class=\"wp-block-paragraph\">• Створення матеріальних і нематеріальних продуктів, необхідних для досягнення цілей проєкту.</p>\n\n\n\n<p class=\"wp-block-paragraph\">А також інші проєкти, які покращують життя молоді в громадах і відповідають умовам конкурсу.</p>\n\n\n\n<p class=\"wp-block-paragraph\"> <strong>Реалізація проєктів запланована на березень &#8211; липень 2027 року</strong> відповідно до їхніх календарних планів.</p>\n\n\n\n<p class=\"wp-block-paragraph\"> <strong>Умови конкурсу, вимоги до документів і форма заявки:</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\"><a href=\"https://uyf.gov.ua/programs/hranty-prezydenta-2027\">https://uyf.gov.ua/programs/hranty-prezydenta-2027</a></p>\n\n\n\n<p class=\"wp-block-paragraph\">Програма «Гранти Президента України для молоді з малих територіальних громад» реалізується Міністерством молоді та спорту України та Українським молодіжним фондом.</p>\n\n\n\n<p class=\"has-text-align-right wp-block-paragraph\"><strong>Міністерство молоді та спорту України</strong></p>\n",
-   "protected": false
-  },
-  "categories": [
-   17
-  ],
-  "_links": {
-   "self": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71916",
-     "targetHints": {
-      "allow": [
-       "GET"
-      ]
-     }
-    }
-   ],
-   "collection": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts"
-    }
-   ],
-   "about": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/post"
-    }
-   ],
-   "author": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
-    }
-   ],
-   "replies": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=71916"
-    }
-   ],
-   "version-history": [
-    {
-     "count": 1,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71916/revisions"
-    }
-   ],
-   "predecessor-version": [
-    {
-     "id": 71918,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71916/revisions/71918"
-    }
-   ],
-   "wp:featuredmedia": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/71917"
-    }
-   ],
-   "wp:attachment": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media?parent=71916"
-    }
-   ],
-   "wp:term": [
-    {
-     "taxonomy": "category",
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/categories?post=71916"
-    },
-    {
-     "taxonomy": "post_tag",
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/tags?post=71916"
-    }
-   ],
-   "curies": [
-    {
-     "name": "wp",
-     "href": "https://api.w.org/{rel}",
-     "templated": true
-    }
-   ]
-  },
-  "_embedded": {
-   "wp:featuredmedia": [
-    {
-     "id": 71917,
-     "date": "2026-11-06T11:02:20",
-     "slug": "img_1497",
-     "type": "attachment",
-     "link": "https://ukrainska-gromada.gov.ua/community/startuvav-konkurs-grantiv-prezydenta-ukrayiny-dlya-molodi-z-malyh-terytorialnyh-gromad-na-2027-rik.html/attachment/img_1497",
-     "title": {
-      "rendered": "IMG_1497"
-     },
-     "author": 5,
-     "featured_media": 0,
-     "caption": {
-      "rendered": ""
-     },
-     "alt_text": "",
-     "media_type": "image",
-     "mime_type": "image/jpeg",
-     "media_details": {
-      "width": 960,
-      "height": 1280,
-      "file": "2026/11/img_1497.jpg",
-      "filesize": 143967,
-      "sizes": {
-       "medium": {
-        "file": "img_1497-225x300.jpg",
-        "width": 225,
-        "height": 300,
-        "filesize": 17883,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71916.jpg"
-       },
-       "large": {
-        "file": "img_1497-768x1024.jpg",
-        "width": 768,
-        "height": 1024,
-        "filesize": 126502,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71916.jpg"
-       },
-       "thumbnail": {
-        "file": "img_1497-150x150.jpg",
-        "width": 150,
-        "height": 150,
-        "filesize": 8030,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71916.jpg"
-       },
-       "medium_large": {
-        "file": "img_1497-768x1024.jpg",
-        "width": 768,
-        "height": 1024,
-        "filesize": 126502,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71916.jpg"
-       },
-       "egovt_portfolio_thumb": {
-        "file": "img_1497-450x600.jpg",
-        "width": 450,
-        "height": 600,
-        "filesize": 54438,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71916.jpg"
-       },
-       "egovt_blog_thumb": {
-        "file": "img_1497-420x560.jpg",
-        "width": 420,
-        "height": 560,
-        "filesize": 49013,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71916.jpg"
-       },
-       "full": {
-        "file": "img_1497.jpg",
-        "width": 960,
-        "height": 1280,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71916.jpg"
-       }
-      },
-      "image_meta": {
-       "aperture": "0",
-       "credit": "",
-       "camera": "",
-       "caption": "",
-       "created_timestamp": "0",
-       "copyright": "",
-       "focal_length": "0",
-       "iso": "0",
-       "shutter_speed": "0",
-       "title": "",
-       "orientation": "0",
-       "keywords": [],
-       "alt": ""
-      }
-     },
-     "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71916.jpg",
-     "_links": {
-      "self": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/71917",
-        "targetHints": {
-         "allow": [
-          "GET"
-         ]
-        }
-       }
-      ],
-      "collection": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media"
-       }
-      ],
-      "about": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/attachment"
-       }
-      ],
-      "author": [
-       {
-        "embeddable": true,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
-       }
-      ],
-      "replies": [
-       {
-        "embeddable": true,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=71917"
-       }
-      ],
-      "wp:attached-to": [
-       {
-        "embeddable": true,
-        "post_type": "post",
-        "id": 71916,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71916"
        }
       ],
       "curies": [
