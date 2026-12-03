@@ -1,5 +1,246 @@
 [
  {
+  "id": 72119,
+  "date_gmt": "2026-12-03T12:15:32",
+  "link": "https://ukrainska-gromada.gov.ua/community/3-grudnya-mizhnarodnyj-den-lyudej-z-invalidnistyu.html",
+  "title": {
+   "rendered": "3 грудня — Міжнародний день людей з інвалідністю"
+  },
+  "content": {
+   "rendered": "\n<p class=\"wp-block-paragraph\">Усебічна підтримка та турбота про людей з інвалідністю &#8211; це головна мета працівників &#8220;Центру надання соціальних послуг&#8221; Української міської ради.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Забезпечення соціальною підтримкою (догляд вдома, фізичний супровід осіб з інвалідністю, представництво інтересів, консультування (в т.ч. психологічним), наданням допомоги в натуральній формі, екстрене (кризове) втручання, тощо) та охоплення індивідуальною та груповою роботою дітей та дорослих &#8211;  це щоденна робота соціальних робітників, фахівців із соціальної роботи, психологів та всіх працівників ЦНСП вцілому.</p>\n\n\n\n<figure class=\"wp-block-image size-large\"><img loading=\"lazy\" decoding=\"async\" width=\"691\" height=\"1024\" src=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/939743068_1526793782725136_780384337919882025_n-691x1024.jpg\" alt=\"\" class=\"wp-image-72121\" srcset=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/939743068_1526793782725136_780384337919882025_n-691x1024.jpg 691w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/939743068_1526793782725136_780384337919882025_n-202x300.jpg 202w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/939743068_1526793782725136_780384337919882025_n-378x560.jpg 378w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/939743068_1526793782725136_780384337919882025_n-405x600.jpg 405w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/939743068_1526793782725136_780384337919882025_n.jpg 720w\" sizes=\"auto, (max-width: 691px) 100vw, 691px\" /></figure>\n\n\n\n<p class=\"wp-block-paragraph\">Цього року в рамках виконання заходів цільової програми &#8220;Соціальна підтримка вразливих категорій населення Української міської територіальної громади на 2024-2026 роки&#8221; до Міжнародного дня людей з інвалідністю фахівцями центру для діток було проведено серію сімейних психологічно-розвантажуючих майстер-класів, а також надано 34 &#8220;теплих наборів&#8221;. Дорослих отримувачів соціальних послуг центру забезпечено 268 продуктовими наборами.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Кожна така підтримка соціально незахищених верств населення &#8211; це простір любові, сприйняття та безпеки, де кожна дитина або дорослий відчуває себе почутим, наповненим спокоєм, вірою в диво та у все найкраще. </p>\n",
+   "protected": false
+  },
+  "categories": [
+   17
+  ],
+  "_links": {
+   "self": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72119",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/post"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=72119"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 1,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72119/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 72122,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72119/revisions/72122"
+    }
+   ],
+   "wp:featuredmedia": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/72120"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media?parent=72119"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "category",
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/categories?post=72119"
+    },
+    {
+     "taxonomy": "post_tag",
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/tags?post=72119"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  },
+  "_embedded": {
+   "wp:featuredmedia": [
+    {
+     "id": 72120,
+     "date": "2026-12-03T14:13:42",
+     "slug": "3-grudnya",
+     "type": "attachment",
+     "link": "https://ukrainska-gromada.gov.ua/community/3-grudnya-mizhnarodnyj-den-lyudej-z-invalidnistyu.html/attachment/3-grudnya",
+     "title": {
+      "rendered": "3-grudnya"
+     },
+     "author": 5,
+     "featured_media": 0,
+     "caption": {
+      "rendered": ""
+     },
+     "alt_text": "",
+     "media_type": "image",
+     "mime_type": "image/jpeg",
+     "media_details": {
+      "width": 1080,
+      "height": 720,
+      "file": "2026/12/3-grudnya.jpg",
+      "filesize": 120381,
+      "sizes": {
+       "medium": {
+        "file": "3-grudnya-300x200.jpg",
+        "width": 300,
+        "height": 200,
+        "filesize": 14092,
+        "mime_type": "image/jpeg",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72119.jpg"
+       },
+       "large": {
+        "file": "3-grudnya-1024x683.jpg",
+        "width": 1024,
+        "height": 683,
+        "filesize": 103542,
+        "mime_type": "image/jpeg",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72119.jpg"
+       },
+       "thumbnail": {
+        "file": "3-grudnya-150x150.jpg",
+        "width": 150,
+        "height": 150,
+        "filesize": 6885,
+        "mime_type": "image/jpeg",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72119.jpg"
+       },
+       "medium_large": {
+        "file": "3-grudnya-768x512.jpg",
+        "width": 768,
+        "height": 512,
+        "filesize": 64332,
+        "mime_type": "image/jpeg",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72119.jpg"
+       },
+       "egovt_portfolio_thumb": {
+        "file": "3-grudnya-600x400.jpg",
+        "width": 600,
+        "height": 400,
+        "filesize": 43539,
+        "mime_type": "image/jpeg",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72119.jpg"
+       },
+       "egovt_blog_thumb": {
+        "file": "3-grudnya-560x373.jpg",
+        "width": 560,
+        "height": 373,
+        "filesize": 38409,
+        "mime_type": "image/jpeg",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72119.jpg"
+       },
+       "full": {
+        "file": "3-grudnya.jpg",
+        "width": 1080,
+        "height": 720,
+        "mime_type": "image/jpeg",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72119.jpg"
+       }
+      },
+      "image_meta": {
+       "aperture": "0",
+       "credit": "",
+       "camera": "",
+       "caption": "",
+       "created_timestamp": "0",
+       "copyright": "",
+       "focal_length": "0",
+       "iso": "0",
+       "shutter_speed": "0",
+       "title": "",
+       "orientation": "1",
+       "keywords": [],
+       "alt": ""
+      }
+     },
+     "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72119.jpg",
+     "_links": {
+      "self": [
+       {
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/72120",
+        "targetHints": {
+         "allow": [
+          "GET"
+         ]
+        }
+       }
+      ],
+      "collection": [
+       {
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media"
+       }
+      ],
+      "about": [
+       {
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/attachment"
+       }
+      ],
+      "author": [
+       {
+        "embeddable": true,
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
+       }
+      ],
+      "replies": [
+       {
+        "embeddable": true,
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=72120"
+       }
+      ],
+      "wp:attached-to": [
+       {
+        "embeddable": true,
+        "post_type": "post",
+        "id": 72119,
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72119"
+       }
+      ],
+      "curies": [
+       {
+        "name": "wp",
+        "href": "https://api.w.org/{rel}",
+        "templated": true
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
   "id": 72088,
   "date_gmt": "2026-12-01T11:16:57",
   "link": "https://ukrainska-gromada.gov.ua/community/35-ta-richnyczya-provedennya-vseukrayinskogo-referendumu-na-pidtverdzhennya-akta-progoloshennya-nezalezhnosti-ukrayiny.html",
@@ -5764,216 +6005,6 @@
         "post_type": "post",
         "id": 71942,
         "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71942"
-       }
-      ],
-      "curies": [
-       {
-        "name": "wp",
-        "href": "https://api.w.org/{rel}",
-        "templated": true
-       }
-      ]
-     }
-    }
-   ]
-  }
- },
- {
-  "id": 71933,
-  "date_gmt": "2026-11-09T08:36:30",
-  "link": "https://ukrainska-gromada.gov.ua/community/borgy-za-komunalni-poslugy-na-tymchasovo-okupovanyh-terytoriyah-chy-zobovyazani-vpo-yih-splachuvaty.html",
-  "title": {
-   "rendered": "Борги за комунальні послуги на тимчасово окупованих територіях: чи зобов&#8217;язані ВПО їх сплачувати"
-  },
-  "content": {
-   "rendered": "\n<p class=\"wp-block-paragraph\">Чи нараховується заборгованість за комунальні послуги, якщо житло знаходиться на тимчасово окупованій території, та чи потрібно сплачувати борги, що виникли до окупації?</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>До моменту припинення або скасування воєнного стану в Україні забороняється:</strong></p>\n\n\n\n<ul class=\"wp-block-list\">\n<li>нараховувати плату за житлово-комунальні послуги з дати початку по дату завершення тимчасової окупації територій</li>\n\n\n\n<li>нараховувати та стягувати штрафи, пеню, інфляційні нарахування тощо за заборгованість, утворену через несплату або неповну оплату комунальних послуг (на ТОТ та територіях, де ведуться бойові дії)</li>\n\n\n\n<li>припиняти надання комунальних послуг навіть у разі їх несплати або неповної оплати (на ТОТ та територіях, де ведуться бойові дії).</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\">Також заборонено стягувати заборгованість, утворену після 24 лютого 2022 р. з дати початку бойових дій по дату їх припинення, зі споживачів, які покинули своє місце проживання та надали виконавцю комунальних послуг документ про це, наприклад довідку ВПО.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\">Це передбачено постановою <a href=\"https://zakon.rada.gov.ua/laws/show/206-2022-%D0%BF#Text\">Кабінету Міністрів України від 5 березня 2022 р. № 206 «Деякі питання оплати житлово-комунальних послуг в період воєнного стану»</a>.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Чи потрібно сплачувати борги за комунальні послуги, які утворилися до тимчасової окупації території</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Так</strong>, борги треба сплачувати. Оскільки послуги було надано, то за абонентом залишається обов’язок оплати.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Чи можна списати борги за комунальні послуги</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Ні.</strong> Законодавство не передбачає списання боргів за спожиті житлово-комунальні послуги.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Що робити, якщо борг нарахували під час</strong> <strong>тимчасової окупації території&nbsp;</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Якщо ви отримали повідомлення про заборгованість за комунальні послуги, зверніться до постачальника для врегулювання ситуації.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\">Юристи системи надання БПД можуть допомогти розібратися з нарахуваннями за комунальні послуги, скласти звернення до постачальника про перевірку нарахувань. Зверніться по консультацію.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Як звернутися по консультацію юриста</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Зателефонуйте 0 800 213 103 (дзвінки в межах України безкоштовні).</p>\n\n\n\n<p class=\"wp-block-paragraph\">Напишіть юристам у <a href=\"https://t.me/LegalAidUkraineBot\">Telegram</a>, <a href=\"https://www.viber.com/legalaidukrainebot\">Viber</a>, <a href=\"https://www.facebook.com/Ukraine.Legal.Aid\">Facebook</a>, <a href=\"https://www.instagram.com/ualegalaid\">Instagram</a>.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Або зверніться до найближчого бюро: <a href=\"https://legalaid.gov.ua/kliyentam/poshuk-najblyzhchogo-tsentru-ta-dystantsijnyh-punktiv/\">https://legalaid.gov.ua/kliyentam/poshuk-najblyzhchogo-tsentru-ta-dystantsijnyh-punktiv/</a></p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n",
-   "protected": false
-  },
-  "categories": [
-   17,
-   92
-  ],
-  "_links": {
-   "self": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71933",
-     "targetHints": {
-      "allow": [
-       "GET"
-      ]
-     }
-    }
-   ],
-   "collection": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts"
-    }
-   ],
-   "about": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/post"
-    }
-   ],
-   "author": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
-    }
-   ],
-   "replies": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=71933"
-    }
-   ],
-   "version-history": [
-    {
-     "count": 1,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71933/revisions"
-    }
-   ],
-   "predecessor-version": [
-    {
-     "id": 71935,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71933/revisions/71935"
-    }
-   ],
-   "wp:featuredmedia": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/71934"
-    }
-   ],
-   "wp:attachment": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media?parent=71933"
-    }
-   ],
-   "wp:term": [
-    {
-     "taxonomy": "category",
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/categories?post=71933"
-    },
-    {
-     "taxonomy": "post_tag",
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/tags?post=71933"
-    }
-   ],
-   "curies": [
-    {
-     "name": "wp",
-     "href": "https://api.w.org/{rel}",
-     "templated": true
-    }
-   ]
-  },
-  "_embedded": {
-   "wp:featuredmedia": [
-    {
-     "id": 71934,
-     "date": "2026-11-09T10:36:07",
-     "slug": "23ea0fa3badb4ddbb1ce6f883ffe8e46",
-     "type": "attachment",
-     "link": "https://ukrainska-gromada.gov.ua/community/borgy-za-komunalni-poslugy-na-tymchasovo-okupovanyh-terytoriyah-chy-zobovyazani-vpo-yih-splachuvaty.html/attachment/23ea0fa3badb4ddbb1ce6f883ffe8e46",
-     "title": {
-      "rendered": "23ea0fa3badb4ddbb1ce6f883ffe8e46"
-     },
-     "author": 5,
-     "featured_media": 0,
-     "caption": {
-      "rendered": ""
-     },
-     "alt_text": "",
-     "media_type": "image",
-     "mime_type": "image/jpeg",
-     "media_details": {
-      "width": 554,
-      "height": 554,
-      "file": "2026/11/23ea0fa3badb4ddbb1ce6f883ffe8e46.jpeg",
-      "filesize": 46543,
-      "sizes": {
-       "medium": {
-        "file": "23ea0fa3badb4ddbb1ce6f883ffe8e46-300x300.jpeg",
-        "width": 300,
-        "height": 300,
-        "filesize": 21870,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71933.jpg"
-       },
-       "thumbnail": {
-        "file": "23ea0fa3badb4ddbb1ce6f883ffe8e46-150x150.jpeg",
-        "width": 150,
-        "height": 150,
-        "filesize": 7143,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71933.jpg"
-       },
-       "full": {
-        "file": "23ea0fa3badb4ddbb1ce6f883ffe8e46.jpeg",
-        "width": 554,
-        "height": 554,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71933.jpg"
-       }
-      },
-      "image_meta": {
-       "aperture": "0",
-       "credit": "",
-       "camera": "",
-       "caption": "",
-       "created_timestamp": "0",
-       "copyright": "",
-       "focal_length": "0",
-       "iso": "0",
-       "shutter_speed": "0",
-       "title": "",
-       "orientation": "0",
-       "keywords": [],
-       "alt": ""
-      }
-     },
-     "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71933.jpg",
-     "_links": {
-      "self": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/71934",
-        "targetHints": {
-         "allow": [
-          "GET"
-         ]
-        }
-       }
-      ],
-      "collection": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media"
-       }
-      ],
-      "about": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/attachment"
-       }
-      ],
-      "author": [
-       {
-        "embeddable": true,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
-       }
-      ],
-      "replies": [
-       {
-        "embeddable": true,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=71934"
-       }
-      ],
-      "wp:attached-to": [
-       {
-        "embeddable": true,
-        "post_type": "post",
-        "id": 71933,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71933"
        }
       ],
       "curies": [
