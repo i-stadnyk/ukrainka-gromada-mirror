@@ -1,5 +1,175 @@
 [
  {
+  "id": 72129,
+  "date_gmt": "2026-12-07T10:25:57",
+  "link": "https://ukrainska-gromada.gov.ua/advertisements/ukrayinska-gromada-rozpochala-rozroblennya-misczevogo-planu-upravlinnya-vidhodamy-do-2034-roku.html",
+  "title": {
+   "rendered": "Українська громада розпочала розроблення Місцевого плану управління відходами до 2034 року"
+  },
+  "content": {
+   "rendered": "\n<p class=\"wp-block-paragraph\">Документ визначатиме основні завдання та заходи для ефективного управління відходами на території громади.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Запрошуємо зацікавлених представників підприємств, установ, організацій та громадськості долучитися до роботи над планом і надати свої пропозиції.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Заяви щодо участі в Робочій групі приймаються до 21 грудня, пропозиції до проєкту плану – до 30 грудня 2026 року.</p>\n",
+   "protected": false
+  },
+  "categories": [
+   93
+  ],
+  "_links": {
+   "self": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72129",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/post"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=72129"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 1,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72129/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 72130,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72129/revisions/72130"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media?parent=72129"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "category",
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/categories?post=72129"
+    },
+    {
+     "taxonomy": "post_tag",
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/tags?post=72129"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 72127,
+  "date_gmt": "2026-12-07T10:22:56",
+  "link": "https://ukrainska-gromada.gov.ua/advertisements/do-uvagy-zhyteliv-ukrayinskoyi-miskoyi-terytorialnoyi-gromady.html",
+  "title": {
+   "rendered": "До уваги жителів Української міської територіальної громади!"
+  },
+  "content": {
+   "rendered": "\n<p class=\"wp-block-paragraph\">На розгляд чергової 75-ї сесії Української міської ради, яка відбудеться 10.12.2026р. о 10-00 за адресою пл.Т. Шевченка,1, виноситься питання щодо затвердження депутатами міської ради Оксани Петрівни Бердник на посаду старости Трипільсько-Щербанівського сільського старостинського округу.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Відповідно до частини першої статті 54-1 Закону України «Про місцеве самоврядування в Україні», староста затверджується міською радою за пропозицією міського голови.</p>\n\n\n\n<p class=\"has-text-align-center has-medium-font-size wp-block-paragraph\">Біографічна довідка</p>\n\n\n\n<p class=\"wp-block-paragraph\">Оксана Петрівна Бердник народилася 19 червня 1972 року. Має повну вищу освіту. У 2003 році закінчила Переяслав-Хмельницький державний педагогічний університет імені Григорія Сковороди за спеціальністю «Початкове навчання», здобула кваліфікацію вчителя початкових класів.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Загальний стаж роботи становить понад 32 роки.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Трудову діяльність у селі Трипілля розпочала у 1989 році. Працювала координатором дитячого колективу, бібліотекарем Трипільської середньої школи, директором Трипільського сільського Будинку культури, вихователем дитячого садка «Чебурашка».</p>\n\n\n\n<p class=\"wp-block-paragraph\">З 22 червня 2026 року працює головним спеціалістом земельного відділу виконавчого комітету Української міської ради.</p>\n",
+   "protected": false
+  },
+  "categories": [
+   93
+  ],
+  "_links": {
+   "self": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72127",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/post"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=72127"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 1,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72127/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 72128,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72127/revisions/72128"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media?parent=72127"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "category",
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/categories?post=72127"
+    },
+    {
+     "taxonomy": "post_tag",
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/tags?post=72127"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
   "id": 72119,
   "date_gmt": "2026-12-03T12:15:32",
   "link": "https://ukrainska-gromada.gov.ua/community/3-grudnya-mizhnarodnyj-den-lyudej-z-invalidnistyu.html",
@@ -5679,332 +5849,6 @@
         "post_type": "post",
         "id": 71947,
         "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71947"
-       }
-      ],
-      "curies": [
-       {
-        "name": "wp",
-        "href": "https://api.w.org/{rel}",
-        "templated": true
-       }
-      ]
-     }
-    }
-   ]
-  }
- },
- {
-  "id": 71945,
-  "date_gmt": "2026-11-10T09:13:26",
-  "link": "https://ukrainska-gromada.gov.ua/general/vy-vpo-derzhava-garantuye-vam-bezoplatnu-pravnychu-dopomogu.html",
-  "title": {
-   "rendered": "Ви — ВПО? Держава гарантує вам безоплатну правничу допомогу "
-  },
-  "content": {
-   "rendered": "\n<p class=\"wp-block-paragraph\">Внутрішньо переміщені особи мають право на безоплатну правничу допомогу. Її надає система надання безоплатної правничої допомоги (БПД) — державна мережа, до якої можна звернутися очно, телефоном або онлайн.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Консультації та допомога зі складенням документів</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Це первинна правнича допомога.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Ви можете безоплатно отримати:</p>\n\n\n\n<ul class=\"wp-block-list\">\n<li>консультації та роз&#8217;яснення з будь-яких правових питань</li>\n\n\n\n<li>інформацію про ваші права та способи їх захисту</li>\n\n\n\n<li>допомогу зі складенням заяв, скарг та інших документів правового характеру, крім документів для звернення до суду.</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Допомога зі зверненням до суду</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Це вторинна правнича допомога.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Ви можете безоплатно отримати:</p>\n\n\n\n<ul class=\"wp-block-list\">\n<li>складення документів для звернення до суду</li>\n\n\n\n<li>представництво ваших інтересів у судах, державних органах, органах місцевого самоврядування та перед іншими особами</li>\n\n\n\n<li>представництво ваших інтересів як потерпілої особи або свідка у кримінальному провадженні.</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>З якими питаннями можна звернутися</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Правничу допомогу можна отримати з різних питань. Наприклад, щодо:</p>\n\n\n\n<ul class=\"wp-block-list\">\n<li>оскарження дій чи бездіяльності органів влади</li>\n\n\n\n<li>оформлення пенсійних, інших соціальних виплат та пільг</li>\n\n\n\n<li>відновлення документів, звільнення з роботи на тимчасово окупованій території</li>\n\n\n\n<li>встановлення фактів народження або смерті на тимчасово окупованій території </li>\n\n\n\n<li>стягнення аліментів, розірвання шлюбу, оформлення спадщини</li>\n\n\n\n<li>розв’язання інших правових проблем, у тому числі в судовому порядку.</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Як звернутися по консультацію юриста</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Зателефонуйте 0 800 213 103 (дзвінки в межах України безкоштовні).</p>\n\n\n\n<p class=\"wp-block-paragraph\">Напишіть юристам у <a href=\"https://t.me/LegalAidUkraineBot\">Telegram</a>, <a href=\"https://www.viber.com/legalaidukrainebot\">Viber</a>, <a href=\"https://www.facebook.com/Ukraine.Legal.Aid\">Facebook</a>, <a href=\"https://www.instagram.com/ualegalaid\">Instagram</a>.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Або зверніться до найближчого <a href=\"https://legalaid.gov.ua/kliyentam/poshuk-najblyzhchogo-tsentru-ta-dystantsijnyh-punktiv/\">бюро</a>.</p>\n",
-   "protected": false
-  },
-  "categories": [
-   92
-  ],
-  "_links": {
-   "self": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71945",
-     "targetHints": {
-      "allow": [
-       "GET"
-      ]
-     }
-    }
-   ],
-   "collection": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts"
-    }
-   ],
-   "about": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/post"
-    }
-   ],
-   "author": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
-    }
-   ],
-   "replies": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=71945"
-    }
-   ],
-   "version-history": [
-    {
-     "count": 1,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71945/revisions"
-    }
-   ],
-   "predecessor-version": [
-    {
-     "id": 71946,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71945/revisions/71946"
-    }
-   ],
-   "wp:attachment": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media?parent=71945"
-    }
-   ],
-   "wp:term": [
-    {
-     "taxonomy": "category",
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/categories?post=71945"
-    },
-    {
-     "taxonomy": "post_tag",
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/tags?post=71945"
-    }
-   ],
-   "curies": [
-    {
-     "name": "wp",
-     "href": "https://api.w.org/{rel}",
-     "templated": true
-    }
-   ]
-  }
- },
- {
-  "id": 71942,
-  "date_gmt": "2026-11-10T09:11:38",
-  "link": "https://ukrainska-gromada.gov.ua/community/uvaga-profilaktychni-zahody-proty-skazu-shlyahom-vidstrilu-hyzhyh-dykyh-tvaryn.html",
-  "title": {
-   "rendered": "Увага! Профілактичні заходи проти сказу шляхом відстрілу хижих диких тварин"
-  },
-  "content": {
-   "rendered": "\n<p class=\"wp-block-paragraph\">Повідомляємо жителів громади, що відповідно до рішення оперативного штабу Ради оборони Київської області,&nbsp; позачергового засідання місцевої Державної надзвичайної протиепізоотичної комісії при Обухівській РДА, у період з 11 листопада по 31 грудня 2026 року на території мисливських угідь Обухівського району, зокрема й Української громади, проводитимуться профілактичні заходи з регулювання чисельності диких хижих тварин (лисиць, вовків, шакалів) з метою запобігання поширенню небезпечних захворювань, зокрема сказу, та контролю популяцій.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Серед узгоджених мисливських угідь: Миронівське, Ржищівське, Кагарлицьке, Богуславське Обухівське, Трипільське.</p>\n\n\n\n<p class=\"wp-block-paragraph\">У межах нашої громади заходи відбуватимуться в с. Халеп’я, Трипілля, Жуківці, Верем’я, Щербанівка.<br><br>Просимо мешканців бути уважними та враховувати цю інформацію під час перебування поблизу лісових і мисливських угідь.<br><br>Не залишайте домашніх тварин без нагляду.</p>\n",
-   "protected": false
-  },
-  "categories": [
-   17
-  ],
-  "_links": {
-   "self": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71942",
-     "targetHints": {
-      "allow": [
-       "GET"
-      ]
-     }
-    }
-   ],
-   "collection": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts"
-    }
-   ],
-   "about": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/post"
-    }
-   ],
-   "author": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
-    }
-   ],
-   "replies": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=71942"
-    }
-   ],
-   "version-history": [
-    {
-     "count": 1,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71942/revisions"
-    }
-   ],
-   "predecessor-version": [
-    {
-     "id": 71944,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71942/revisions/71944"
-    }
-   ],
-   "wp:featuredmedia": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/71943"
-    }
-   ],
-   "wp:attachment": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media?parent=71942"
-    }
-   ],
-   "wp:term": [
-    {
-     "taxonomy": "category",
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/categories?post=71942"
-    },
-    {
-     "taxonomy": "post_tag",
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/tags?post=71942"
-    }
-   ],
-   "curies": [
-    {
-     "name": "wp",
-     "href": "https://api.w.org/{rel}",
-     "templated": true
-    }
-   ]
-  },
-  "_embedded": {
-   "wp:featuredmedia": [
-    {
-     "id": 71943,
-     "date": "2026-11-10T11:11:25",
-     "slug": "636604767674a13ade14fe_image",
-     "type": "attachment",
-     "link": "https://ukrainska-gromada.gov.ua/community/uvaga-profilaktychni-zahody-proty-skazu-shlyahom-vidstrilu-hyzhyh-dykyh-tvaryn.html/attachment/636604767674a13ade14fe_image",
-     "title": {
-      "rendered": "636604767674a13ade14fe_image"
-     },
-     "author": 5,
-     "featured_media": 0,
-     "caption": {
-      "rendered": ""
-     },
-     "alt_text": "",
-     "media_type": "image",
-     "mime_type": "image/jpeg",
-     "media_details": {
-      "width": 1166,
-      "height": 606,
-      "file": "2026/11/636604767674a13ade14fe_image.jpeg",
-      "filesize": 299730,
-      "sizes": {
-       "medium": {
-        "file": "636604767674a13ade14fe_image-300x156.jpeg",
-        "width": 300,
-        "height": 156,
-        "filesize": 10104,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71942.jpg"
-       },
-       "large": {
-        "file": "636604767674a13ade14fe_image-1024x532.jpeg",
-        "width": 1024,
-        "height": 532,
-        "filesize": 61720,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71942.jpg"
-       },
-       "thumbnail": {
-        "file": "636604767674a13ade14fe_image-150x150.jpeg",
-        "width": 150,
-        "height": 150,
-        "filesize": 5678,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71942.jpg"
-       },
-       "medium_large": {
-        "file": "636604767674a13ade14fe_image-768x399.jpeg",
-        "width": 768,
-        "height": 399,
-        "filesize": 39979,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71942.jpg"
-       },
-       "egovt_portfolio_thumb": {
-        "file": "636604767674a13ade14fe_image-600x312.jpeg",
-        "width": 600,
-        "height": 312,
-        "filesize": 28015,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71942.jpg"
-       },
-       "egovt_blog_thumb": {
-        "file": "636604767674a13ade14fe_image-560x291.jpeg",
-        "width": 560,
-        "height": 291,
-        "filesize": 25499,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71942.jpg"
-       },
-       "full": {
-        "file": "636604767674a13ade14fe_image.jpeg",
-        "width": 1166,
-        "height": 606,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71942.jpg"
-       }
-      },
-      "image_meta": {
-       "aperture": "0",
-       "credit": "",
-       "camera": "",
-       "caption": "",
-       "created_timestamp": "0",
-       "copyright": "",
-       "focal_length": "0",
-       "iso": "0",
-       "shutter_speed": "0",
-       "title": "",
-       "orientation": "0",
-       "keywords": [],
-       "alt": ""
-      }
-     },
-     "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71942.jpg",
-     "_links": {
-      "self": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/71943",
-        "targetHints": {
-         "allow": [
-          "GET"
-         ]
-        }
-       }
-      ],
-      "collection": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media"
-       }
-      ],
-      "about": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/attachment"
-       }
-      ],
-      "author": [
-       {
-        "embeddable": true,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
-       }
-      ],
-      "replies": [
-       {
-        "embeddable": true,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=71943"
-       }
-      ],
-      "wp:attached-to": [
-       {
-        "embeddable": true,
-        "post_type": "post",
-        "id": 71942,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71942"
        }
       ],
       "curies": [
