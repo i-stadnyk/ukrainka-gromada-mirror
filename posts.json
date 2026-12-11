@@ -1,5 +1,223 @@
 [
  {
+  "id": 72180,
+  "date_gmt": "2026-12-11T11:16:24",
+  "link": "https://ukrainska-gromada.gov.ua/community/do-uvagy-pidpryyemcziv-ta-meshkancziv-gromady-pravyla-realizacziyi-ta-prydbannya-novorichnyh-yalynok.html",
+  "title": {
+   "rendered": "До уваги підприємців та мешканців громади! Правила реалізації та придбання новорічних ялинок"
+  },
+  "content": {
+   "rendered": "\n<p class=\"wp-block-paragraph\">На виконання доручення Державної екологічної інспекції України, звернення Державної екологічної інспекції Північного округу та Обухівської районної державної (військової) адміністрації, виконавчий комітет Української міської ради нагадує про необхідність суворого дотримання вимог природоохоронного законодавства під час заготівлі та продажу хвойних насаджень напередодні Нового 2027 року.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Вимоги до реалізаторів (підприємців):</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">&#8211; Продаж хвойних дерев на ринках, ярмарках та в інших місцях торгівлі дозволяється виключно за наявності належних документів, що підтверджують законність їх походження та придбання.</p>\n\n\n\n<p class=\"wp-block-paragraph\">&#8211; Забороняється незаконна порубка, перевезення, зберігання та збут дерев без відповідних дозвільних документів.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Відповідальність за порушення законодавства:</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">Кодексом України про адміністративні правопорушення передбачено відповідальність за такі дії:<br>&#8211; <strong>Стаття 88-1</strong> — порушення порядку придбання чи збуту об’єктів рослинного світу тягне за собою накладення штрафу з конфіскацією дерев або без такої.<br>&#8211; <strong>Стаття 65</strong> — незаконна порубка, пошкодження, перевезення або зберігання незаконно зрубаних дерев і чагарників, а також знищення лісових культур і молодняка.<br>&#8211; <strong>Стаття 153</strong> — знищення або пошкодження зелених насаджень у межах населених пунктів та за їх межами.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Закликаємо мешканців Української громади</strong> бути свідомими, берегти природу та купувати новорічні дерева лише в офіційно визначених місцях торгівлі, перевіряючи наявність документів та маркування у продавців.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><em>Виконавчий комітет Української міської ради</em></p>\n",
+   "protected": false
+  },
+  "categories": [
+   17
+  ],
+  "_links": {
+   "self": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72180",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/post"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/1"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=72180"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 1,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72180/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 72182,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72180/revisions/72182"
+    }
+   ],
+   "wp:featuredmedia": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/72181"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media?parent=72180"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "category",
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/categories?post=72180"
+    },
+    {
+     "taxonomy": "post_tag",
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/tags?post=72180"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  },
+  "_embedded": {
+   "wp:featuredmedia": [
+    {
+     "id": 72181,
+     "date": "2026-12-11T13:16:16",
+     "slug": "elka",
+     "type": "attachment",
+     "link": "https://ukrainska-gromada.gov.ua/elka",
+     "title": {
+      "rendered": "elka"
+     },
+     "author": 1,
+     "featured_media": 0,
+     "caption": {
+      "rendered": ""
+     },
+     "alt_text": "",
+     "media_type": "image",
+     "mime_type": "image/jpeg",
+     "media_details": {
+      "width": 800,
+      "height": 532,
+      "file": "2026/12/elka.jpg",
+      "filesize": 85755,
+      "sizes": {
+       "medium": {
+        "file": "elka-300x200.jpg",
+        "width": 300,
+        "height": 200,
+        "filesize": 17010,
+        "mime_type": "image/jpeg",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72180.jpg"
+       },
+       "thumbnail": {
+        "file": "elka-150x150.jpg",
+        "width": 150,
+        "height": 150,
+        "filesize": 7612,
+        "mime_type": "image/jpeg",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72180.jpg"
+       },
+       "medium_large": {
+        "file": "elka-768x511.jpg",
+        "width": 768,
+        "height": 511,
+        "filesize": 83758,
+        "mime_type": "image/jpeg",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72180.jpg"
+       },
+       "egovt_portfolio_thumb": {
+        "file": "elka-600x399.jpg",
+        "width": 600,
+        "height": 399,
+        "filesize": 55592,
+        "mime_type": "image/jpeg",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72180.jpg"
+       },
+       "egovt_blog_thumb": {
+        "file": "elka-560x372.jpg",
+        "width": 560,
+        "height": 372,
+        "filesize": 49117,
+        "mime_type": "image/jpeg",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72180.jpg"
+       },
+       "full": {
+        "file": "elka.jpg",
+        "width": 800,
+        "height": 532,
+        "mime_type": "image/jpeg",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72180.jpg"
+       }
+      },
+      "image_meta": {
+       "aperture": "0",
+       "credit": "",
+       "camera": "",
+       "caption": "",
+       "created_timestamp": "0",
+       "copyright": "",
+       "focal_length": "0",
+       "iso": "0",
+       "shutter_speed": "0",
+       "title": "",
+       "orientation": "0",
+       "keywords": [],
+       "alt": ""
+      }
+     },
+     "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72180.jpg",
+     "_links": {
+      "self": [
+       {
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/72181",
+        "targetHints": {
+         "allow": [
+          "GET"
+         ]
+        }
+       }
+      ],
+      "collection": [
+       {
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media"
+       }
+      ],
+      "about": [
+       {
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/attachment"
+       }
+      ],
+      "author": [
+       {
+        "embeddable": true,
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/1"
+       }
+      ],
+      "replies": [
+       {
+        "embeddable": true,
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=72181"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
   "id": 72169,
   "date_gmt": "2026-12-09T14:13:25",
   "link": "https://ukrainska-gromada.gov.ua/goverment/uvaga-tymchasovo-zmineno-grafik-roboty-vykonavchogo-komitetu-ukrayinskoyi-miskoyi-rady-2.html",
@@ -5562,247 +5780,6 @@
         "post_type": "post",
         "id": 71993,
         "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71993"
-       }
-      ],
-      "curies": [
-       {
-        "name": "wp",
-        "href": "https://api.w.org/{rel}",
-        "templated": true
-       }
-      ]
-     }
-    }
-   ]
-  }
- },
- {
-  "id": 71974,
-  "date_gmt": "2026-11-13T08:16:15",
-  "link": "https://ukrainska-gromada.gov.ua/community/74-te-sesijne-zasidannya-deputativ-ukrayinskoyi-miskoyi-rady-viii-sklykannya-rezultaty.html",
-  "title": {
-   "rendered": "74-те сесійне засідання депутатів Української міської ради VIII скликання. Результати"
-  },
-  "content": {
-   "rendered": "\n<p class=\"wp-block-paragraph\">Учора відбулося 74-те сесійне засідання депутатів Української міської ради VIII скликання</p>\n\n\n\n<p class=\"wp-block-paragraph\">Цього разу на засідання прийшли не лише депутати та представники виконавчого комітету, а й жителі міста Українка &#8211; і це зрозуміло, адже найактуальнішими питаннями наразі є опалення, водопостачання та електроенергія.</p>\n\n\n\n<figure class=\"wp-block-image size-large\"><img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"771\" src=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/11/photo_2026-11-13_10-00-34-1024x771.jpg\" alt=\"\" class=\"wp-image-71976\" srcset=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/11/photo_2026-11-13_10-00-34-1024x771.jpg 1024w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/11/photo_2026-11-13_10-00-34-767x578.jpg 767w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/11/photo_2026-11-13_10-00-34-300x226.jpg 300w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/11/photo_2026-11-13_10-00-34-560x422.jpg 560w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/11/photo_2026-11-13_10-00-34-600x452.jpg 600w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/11/photo_2026-11-13_10-00-34.jpg 1280w\" sizes=\"auto, (max-width: 1024px) 100vw, 1024px\" /></figure>\n\n\n\n<p class=\"wp-block-paragraph\">Через російську агресію та удари по енергетичній інфраструктурі складна ситуація склалася в багатьох містах України. Українка також зіштовхнулася з серйозними викликами. Жителі прийшли на сесію, щоб почути позицію депутатів, міського голови та поставити запитання тим, хто ухвалює рішення та відповідає за життєзабезпечення міста.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Інформацію щодо водопостачання, теплопостачання та електропостачання надали міський голова Олександр Туренко та начальник управління розвитку інфраструктури Олексій Шевченко.</p>\n\n\n\n<p class=\"wp-block-paragraph\"> Електропостачання</p>\n\n\n\n<p class=\"wp-block-paragraph\">Наразі забезпечується безперебійне електропостачання багатоповерхових житлових будинків. Для цього виконавчим комітетом спільно КОДА та компанією ДТЕК вжито відповідних заходів. Утім, аварійні відключення залишаються можливими.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Також напрацьовуються звернення до НКРЕКП щодо зниження тарифу на електроенергію для жителів міста на період відсутності опалення.</p>\n\n\n\n<p class=\"wp-block-paragraph\"> Водопостачання та утримання житлового фонду</p>\n\n\n\n<p class=\"wp-block-paragraph\">Завдяки придбаним генераторам та створеному запасу пального наразі забезпечується постійне водопостачання житлових будинків. Жителям також надали інформацію про роботу КП «Водопровідно-каналізаційне підприємство» та КП «ПОЖ».</p>\n\n\n\n<p class=\"wp-block-paragraph\">Окремо розповіли про міську Програму співфінансування робіт з реконструкції, капітального ремонту та заходів з енергозбереження у багатоквартирних будинках Української міської територіальної громади на 2025–2027 роки.</p>\n\n\n\n<p class=\"wp-block-paragraph\">У межах програми співвласники багатоквартирних будинків ініціювали та впроваджували протягом 2026 року утеплення підвальних приміщень, заміну вікон, ремонт приміщень, реконструкцію електрощитових, встановлення індивідуальних теплових пунктів та інші передбачені програмою роботи.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Важливо розуміти, що програма не реалізується автоматично. Щоб скористатися її можливостями, жителям необхідно об&#8217;єднатися, визначити першочергові потреби свого будинку та ініціювати відповідні роботи. Адже від активності співвласників також залежить готовність будинку до складних умов.</p>\n\n\n\n<p class=\"wp-block-paragraph\"> Теплопостачання</p>\n\n\n\n<p class=\"wp-block-paragraph\">У питанні опалення важливо розмежувати роботи, які були проведені під час підготовки до опалювального сезону та нинішню ситуацію, коли місто зіштовхнулося з відсутністю теплоносія через наслідки російської агресії.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Жителям надали інформацію про проведені заходи з підготовки системи до опалювального сезону. Водночас наразі основною проблемою залишається відсутність теплоносія. Щодо відновлення теплопостачання житлового сектору поінформували про проєкт, який реалізується Київською обласною державною адміністрацією.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Окремо розглянули питання опалення закладів освіти. Під час сесії депутати підтримали виділення коштів на придбання блочно-модульних котелень, які забезпечуватимуть заклади освіти теплом.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Окрім питань, що безпосередньо стосуються життєдіяльності міста, депутати розглянули та ухвалили низку рішень у різних сферах життя громади. Зокрема, вони стосувалися фінансів громади, управління комунальним майном, розвитку інфраструктури, роботи комунальних підприємств, соціальної та гуманітарної сфер, а також земельних відносин.</p>\n\n\n\n<p class=\"wp-block-paragraph\"> Важливо розуміти, що у воєнний час частину інформації, особливо тієї, що стосується критичної інфраструктури та безпеки неможливо оприлюднювати у соціальних мережах. Тому нагадаємо &#8211; сесії міської ради є відкритими для громади, а прийом міського голови відбувається щосереди.</p>\n\n\n\n<p class=\"wp-block-paragraph\">В Українці живуть і працюють фахівці Трипільської ТЕС, ДСНС, поліції, ДТЕК, водопровідно-каналізаційного підприємства, КП «ПОЖ» та їхні родини. Усі вони зацікавлені у відновленні й стабільній роботі міської інфраструктури. Це спільна справа, яка потребує професійності, відповідальності, взаєморозуміння та підтримки.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Діалог має тривати. Адже лише у відкритому спілкуванні, з розумінням наявних проблем та спільною роботою можна шукати рішення і долати виклики, перед якими сьогодні опинилася наша країна.</p>\n",
-   "protected": false
-  },
-  "categories": [
-   17
-  ],
-  "_links": {
-   "self": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71974",
-     "targetHints": {
-      "allow": [
-       "GET"
-      ]
-     }
-    }
-   ],
-   "collection": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts"
-    }
-   ],
-   "about": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/post"
-    }
-   ],
-   "author": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
-    }
-   ],
-   "replies": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=71974"
-    }
-   ],
-   "version-history": [
-    {
-     "count": 1,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71974/revisions"
-    }
-   ],
-   "predecessor-version": [
-    {
-     "id": 71977,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71974/revisions/71977"
-    }
-   ],
-   "wp:featuredmedia": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/71975"
-    }
-   ],
-   "wp:attachment": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media?parent=71974"
-    }
-   ],
-   "wp:term": [
-    {
-     "taxonomy": "category",
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/categories?post=71974"
-    },
-    {
-     "taxonomy": "post_tag",
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/tags?post=71974"
-    }
-   ],
-   "curies": [
-    {
-     "name": "wp",
-     "href": "https://api.w.org/{rel}",
-     "templated": true
-    }
-   ]
-  },
-  "_embedded": {
-   "wp:featuredmedia": [
-    {
-     "id": 71975,
-     "date": "2026-11-13T10:15:31",
-     "slug": "photo_2026-11-13_10-00-34-2",
-     "type": "attachment",
-     "link": "https://ukrainska-gromada.gov.ua/community/74-te-sesijne-zasidannya-deputativ-ukrayinskoyi-miskoyi-rady-viii-sklykannya-rezultaty.html/attachment/photo_2026-11-13_10-00-34-2",
-     "title": {
-      "rendered": "photo_2026-11-13_10-00-34 (2)"
-     },
-     "author": 5,
-     "featured_media": 0,
-     "caption": {
-      "rendered": ""
-     },
-     "alt_text": "",
-     "media_type": "image",
-     "mime_type": "image/jpeg",
-     "media_details": {
-      "width": 1280,
-      "height": 964,
-      "file": "2026/11/photo_2026-11-13_10-00-34-2.jpg",
-      "filesize": 98523,
-      "sizes": {
-       "medium": {
-        "file": "photo_2026-11-13_10-00-34-2-300x226.jpg",
-        "width": 300,
-        "height": 226,
-        "filesize": 10302,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71974.jpg"
-       },
-       "large": {
-        "file": "photo_2026-11-13_10-00-34-2-1024x771.jpg",
-        "width": 1024,
-        "height": 771,
-        "filesize": 64124,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71974.jpg"
-       },
-       "thumbnail": {
-        "file": "photo_2026-11-13_10-00-34-2-150x150.jpg",
-        "width": 150,
-        "height": 150,
-        "filesize": 4841,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71974.jpg"
-       },
-       "medium_large": {
-        "file": "photo_2026-11-13_10-00-34-2-768x578.jpg",
-        "width": 768,
-        "height": 578,
-        "filesize": 41668,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71974.jpg"
-       },
-       "egovt_portfolio_thumb": {
-        "file": "photo_2026-11-13_10-00-34-2-600x452.jpg",
-        "width": 600,
-        "height": 452,
-        "filesize": 28435,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71974.jpg"
-       },
-       "egovt_blog_thumb": {
-        "file": "photo_2026-11-13_10-00-34-2-560x422.jpg",
-        "width": 560,
-        "height": 422,
-        "filesize": 25612,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71974.jpg"
-       },
-       "full": {
-        "file": "photo_2026-11-13_10-00-34-2.jpg",
-        "width": 1280,
-        "height": 964,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71974.jpg"
-       }
-      },
-      "image_meta": {
-       "aperture": "0",
-       "credit": "",
-       "camera": "",
-       "caption": "",
-       "created_timestamp": "0",
-       "copyright": "",
-       "focal_length": "0",
-       "iso": "0",
-       "shutter_speed": "0",
-       "title": "",
-       "orientation": "0",
-       "keywords": [],
-       "alt": ""
-      }
-     },
-     "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71974.jpg",
-     "_links": {
-      "self": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/71975",
-        "targetHints": {
-         "allow": [
-          "GET"
-         ]
-        }
-       }
-      ],
-      "collection": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media"
-       }
-      ],
-      "about": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/attachment"
-       }
-      ],
-      "author": [
-       {
-        "embeddable": true,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
-       }
-      ],
-      "replies": [
-       {
-        "embeddable": true,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=71975"
-       }
-      ],
-      "wp:attached-to": [
-       {
-        "embeddable": true,
-        "post_type": "post",
-        "id": 71974,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71974"
        }
       ],
       "curies": [
