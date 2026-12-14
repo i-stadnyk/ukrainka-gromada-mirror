@@ -1,5 +1,850 @@
 [
  {
+  "id": 72208,
+  "date_gmt": "2026-12-14T07:33:46",
+  "link": "https://ukrainska-gromada.gov.ua/general/grafik-vyyiznogo-pryjomu-gromadyan-kerivnycztvom-obuhivskoyi-rajonnoyi-derzhavnoyi-vijskovoyi-administracziyi-u-grudni-2026.html",
+  "title": {
+   "rendered": "Графік виїзного прийому громадян керівництвом Обухівської районної державної (військової) адміністрації у грудні, 2026"
+  },
+  "content": {
+   "rendered": "\n<div data-wp-interactive=\"core/file\" class=\"wp-block-file\"><object data-wp-bind--hidden=\"!state.hasPdfPreview\" hidden class=\"wp-block-file__embed\" data=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/grafik-vp-gruden.pdf\" type=\"application/pdf\" style=\"width:100%;height:600px\" aria-label=\"Вставка Графік ВП грудень\"></object><a id=\"wp-block-file--media-60e4ac0c-1615-4220-afea-44f100cce783\" href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/grafik-vp-gruden.pdf\">Графік ВП грудень</a><a href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/grafik-vp-gruden.pdf\" class=\"wp-block-file__button wp-element-button\" download aria-describedby=\"wp-block-file--media-60e4ac0c-1615-4220-afea-44f100cce783\">Завантажити</a></div>\n",
+   "protected": false
+  },
+  "categories": [
+   92
+  ],
+  "_links": {
+   "self": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72208",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/post"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=72208"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 1,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72208/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 72210,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72208/revisions/72210"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media?parent=72208"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "category",
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/categories?post=72208"
+    },
+    {
+     "taxonomy": "post_tag",
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/tags?post=72208"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 72205,
+  "date_gmt": "2026-12-14T07:22:35",
+  "link": "https://ukrainska-gromada.gov.ua/community/nszu-na-kyyivshhyni-ponad-82-tysyachi-pacziyentiv-skorystalysya-bezoplatnoyu-stomatologichnoyu-dopomogoyu-dlya-vijskovosluzhbovcziv-ta-veteraniv-vijny.html",
+  "title": {
+   "rendered": "НСЗУ: на Київщині понад 8,2 тисячі пацієнтів скористалися безоплатною стоматологічною допомогою для військовослужбовців та ветеранів війни"
+  },
+  "content": {
+   "rendered": "\n<p class=\"wp-block-paragraph\">Спільна робота Уряду, МОЗ та НСЗУ спрямована на розширення доступності до необхідної медичної допомоги, забезпечення безперервності лікування та відновлення здоров’я пацієнтів. Безоплатне зуболікування та зубопротезування є важливою складовою державної політики підтримки військовослужбовців і ветеранів війни.</p>\n\n\n\n<ul class=\"wp-block-list\">\n<li>«Ми бачимо, як серед наших захисників і захисниць зростає потреба на<br>стоматологічні послуги. За 11 місяців 2026 року їх безоплатно отримали<br>загалом 155 135 пацієнтів — на 42,6% більше, ніж за весь попередній рік.<br>Медичні заклади по всій Україні надали 35 573 послуги із зубопротезування<br>та 147 297 послуг із планової стоматологічної допомоги. Наразі<br>опрацьовуємо рішення, які дадуть змогу охопити безоплатним лікуванням<br>ще більше військовослужбовців і ветеранів війни», — зазначає Голова<br>НСЗУ Наталія Гусак.<br>Зокрема, в Київській області від початку 2026 року безоплатну комплексну стоматологічну допомогу отримали 8 239 пацієнти. Для них медичні заклади регіону<br>надали 2 006 послуг із зубопротезування та 7 558 послуг із планової стоматологічної<br>допомоги.<br></li>\n\n\n\n<li>Право на безоплатне зуболікування та зубопротезування мають військовослужбовці,<br>учасники бойових дій, особи з інвалідністю внаслідок війни, військовослужбовці з числа<br>іноземців та осіб без громадянства, які проходять військову службу за контрактом у<br>визначених законодавством військових формуваннях, а також особи, стосовно яких<br>встановлено факт позбавлення особистої свободи внаслідок збройної агресії проти<br>України. Також послуги доступні для осіб з інвалідністю внаслідок Чорнобильської<br>катастрофи та осіб, які внаслідок катастрофи захворіли на променеву хворобу (категорія<br>1).<br></li>\n\n\n\n<li>Залежно від медичних показань пацієнти можуть скористатися як плановим лікуванням<br>зубів, так і зубопротезуванням. Зокрема, НСЗУ оплачує стоматологічний огляд,<br>рентгенологічні дослідження, лікування карієсу та його ускладнень, травматичних і<br>нетравматичних ушкоджень зубів, відновлення їх форми, видалення, очищення від<br>твердих зубних відкладень, шинування та стабілізацію рухомих зубів.<br>Для пацієнтів, які потребують протезування, безоплатними є всі його етапи — від<br>огляду, діагностики та підготовки ротової порожнини до виготовлення, встановлення й<br>корекції протезів. Передбачено встановлення металокерамічних, нейлонових,<br>акрилових, бюгельних та суцільнолитих протезів, а також вкладок для відновлення<br>окремих зубів. Знеболення входить до обох пакетів послуг.<br><br>Стоматологічна допомога доступна і під час стаціонарного лікування або проходження<br>реабілітації. За потреби лікувати та протезувати зуби можна в різних медичних закладах.<br>Пацієнти можуть обирати як комунальні, так і приватні стоматології.<br>Щоб скористатися безоплатними послугами, пацієнту необхідно звернутися до закладу,<br>який має відповідний договір з НСЗУ, отримати направлення від лікаря-стоматолога та<br>подати заяву. До неї додаються копії паспорта, ідентифікаційного коду та документа, що<br>підтверджує відповідний статус, із пред’явленням оригіналів.<br>Військовослужбовці з числа іноземців та осіб без громадянства подають паспортний<br>документ або службове посвідчення та довідку про виконання бойових завдань.<br>Звільнені з полону — документ, що посвідчує особу, та виписку з Єдиного реєстру осіб,<br>стосовно яких встановлено факт позбавлення особистої свободи внаслідок збройної<br>агресії проти України.<br>Наразі у Київській області відповідні договори з НСЗУ мають 34 надавачів медичних<br>послуг. Зуболікування доступне у 35 місцях надання послуг, зубопротезування — у 13.<br></li>\n\n\n\n<li>Обрати найближчий заклад охорони здоров’я можна за допомогою електронної карти<br>НСЗУ: <a href=\"https://nszu.gov.ua/dashboards/nadavaci-medicnix-poslug-za-napriamomzuboprotezuv\">https://nszu.gov.ua/dashboards/nadavaci-medicnix-poslug-za-napriamomzuboprotezuv</a>. Інформацію про місця надання безоплатної стоматологічної допомоги<br>також можна отримати у контакт-центрі НСЗУ за номером 1677.<br>Тариф на оплату медичних послуг за одного пацієнта в межах календарного року<br>становить 34 966 грн за зубопротезування та 24 952 грн за планову стоматологічну<br>допомогу.<br></li>\n\n\n\n<li>Загалом за надані цьогоріч послуги комплексної стоматологічної допомоги захисникам<br>і захисницям НСЗУ сплатила закладам охорони здоров’я Київської області понад 48,1<br>млн грн. З них: 24,06 млн грн — за зубопротезування та 24,04 млн грн — за<br>зуболікування.<br></li>\n\n\n\n<li>Куди звертатися у разі порушення прав пацієнта<br>Якщо у закладі охорони здоров’я, який має відповідний договір з НСЗУ, вимагають<br>оплату за медичні послуги чи медичні вироби, що гарантовані державою безоплатно, або<br>безпідставно відмовляють у наданні допомоги, пацієнт може звернутися до контактцентру НСЗУ за номером 1677 або подати скаргу через офіційний сайт НСЗУ.<br>Детальний алгоритм подання скарги: <a href=\"https://cutt.ly/2tYrOY4z\">https://cutt.ly/2tYrOY4z</a>.</li>\n</ul>\n",
+   "protected": false
+  },
+  "categories": [
+   17
+  ],
+  "_links": {
+   "self": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72205",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/post"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=72205"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 1,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72205/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 72207,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72205/revisions/72207"
+    }
+   ],
+   "wp:featuredmedia": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/72206"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media?parent=72205"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "category",
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/categories?post=72205"
+    },
+    {
+     "taxonomy": "post_tag",
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/tags?post=72205"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  },
+  "_embedded": {
+   "wp:featuredmedia": [
+    {
+     "id": 72206,
+     "date": "2026-12-14T09:22:24",
+     "slug": "933369387_1565287778981188_3126945248843529767_n",
+     "type": "attachment",
+     "link": "https://ukrainska-gromada.gov.ua/community/nszu-na-kyyivshhyni-ponad-82-tysyachi-pacziyentiv-skorystalysya-bezoplatnoyu-stomatologichnoyu-dopomogoyu-dlya-vijskovosluzhbovcziv-ta-veteraniv-vijny.html/attachment/933369387_1565287778981188_3126945248843529767_n",
+     "title": {
+      "rendered": "933369387_1565287778981188_3126945248843529767_n"
+     },
+     "author": 5,
+     "featured_media": 0,
+     "caption": {
+      "rendered": ""
+     },
+     "alt_text": "",
+     "media_type": "image",
+     "mime_type": "image/jpeg",
+     "media_details": {
+      "width": 547,
+      "height": 365,
+      "file": "2026/12/933369387_1565287778981188_3126945248843529767_n.jpg",
+      "filesize": 31663,
+      "sizes": {
+       "thumbnail": {
+        "width": 150,
+        "height": 150,
+        "file": "933369387_1565287778981188_3126945248843529767_n-150x150.jpg",
+        "filesize": 8125,
+        "mime_type": "image/jpeg",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72205.jpg"
+       },
+       "medium": {
+        "width": 300,
+        "height": 200,
+        "file": "933369387_1565287778981188_3126945248843529767_n-300x200.jpg",
+        "filesize": 17346,
+        "mime_type": "image/jpeg",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72205.jpg"
+       },
+       "full": {
+        "file": "933369387_1565287778981188_3126945248843529767_n.jpg",
+        "width": 547,
+        "height": 365,
+        "mime_type": "image/jpeg",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72205.jpg"
+       }
+      },
+      "image_meta": {
+       "aperture": "0",
+       "credit": "",
+       "camera": "",
+       "caption": "",
+       "created_timestamp": "0",
+       "copyright": "",
+       "focal_length": "0",
+       "iso": "0",
+       "shutter_speed": "0",
+       "title": "",
+       "orientation": "0",
+       "keywords": [],
+       "alt": ""
+      }
+     },
+     "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72205.jpg",
+     "_links": {
+      "self": [
+       {
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/72206",
+        "targetHints": {
+         "allow": [
+          "GET"
+         ]
+        }
+       }
+      ],
+      "collection": [
+       {
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media"
+       }
+      ],
+      "about": [
+       {
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/attachment"
+       }
+      ],
+      "author": [
+       {
+        "embeddable": true,
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
+       }
+      ],
+      "replies": [
+       {
+        "embeddable": true,
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=72206"
+       }
+      ],
+      "wp:attached-to": [
+       {
+        "embeddable": true,
+        "post_type": "post",
+        "id": 72205,
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72205"
+       }
+      ],
+      "curies": [
+       {
+        "name": "wp",
+        "href": "https://api.w.org/{rel}",
+        "templated": true
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
+  "id": 72202,
+  "date_gmt": "2026-12-14T07:04:37",
+  "link": "https://ukrainska-gromada.gov.ua/general/zymova-pidtrymka-startuvala-onovlena-programa-energopidtrymky-biznesu.html",
+  "title": {
+   "rendered": "Зимова підтримка: стартувала оновлена програма енергопідтримки бізнесу"
+  },
+  "content": {
+   "rendered": "\n<div data-wp-interactive=\"core/file\" class=\"wp-block-file\"><object data-wp-bind--hidden=\"!state.hasPdfPreview\" hidden class=\"wp-block-file__embed\" data=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/energoefektyvnist-ta-tochka-opory.pdf\" type=\"application/pdf\" style=\"width:100%;height:600px\" aria-label=\"Вставка Енергоефективність та Точка опори\"></object><a id=\"wp-block-file--media-82fdf270-ec8e-499f-8e98-aef6e3efcb0d\" href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/energoefektyvnist-ta-tochka-opory.pdf\">Енергоефективність та Точка опори</a><a href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/energoefektyvnist-ta-tochka-opory.pdf\" class=\"wp-block-file__button wp-element-button\" download aria-describedby=\"wp-block-file--media-82fdf270-ec8e-499f-8e98-aef6e3efcb0d\">Завантажити</a></div>\n",
+   "protected": false
+  },
+  "categories": [
+   92
+  ],
+  "_links": {
+   "self": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72202",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/post"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=72202"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 1,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72202/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 72204,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72202/revisions/72204"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media?parent=72202"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "category",
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/categories?post=72202"
+    },
+    {
+     "taxonomy": "post_tag",
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/tags?post=72202"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 72198,
+  "date_gmt": "2026-12-14T07:00:20",
+  "link": "https://ukrainska-gromada.gov.ua/community/algorytm-dij-pidpryyemstv-shho-postrazhdaly-vnaslidok-prylitu-informaczijna-pamyatka-dlya-subyektiv-gospodaryuvannya.html",
+  "title": {
+   "rendered": "Алгоритм дій підприємств, що постраждали внаслідок «приліту». Інформаційна пам’ятка для суб’єктів господарювання"
+  },
+  "content": {
+   "rendered": "\n<p class=\"wp-block-paragraph\">Покроковий порядок дій для юридичних осіб і ФОП, чиє майно пошкоджено або знищено внаслідок збройної агресії Російської Федерації. Від безпеки людей — до реєстрів, оцінки збитків, податкових питань і програм підтримки.</p>\n\n\n\n<div data-wp-interactive=\"core/file\" class=\"wp-block-file\"><object data-wp-bind--hidden=\"!state.hasPdfPreview\" hidden class=\"wp-block-file__embed\" data=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/algorytm_dij_pry_pryloti.pdf\" type=\"application/pdf\" style=\"width:100%;height:600px\" aria-label=\"Вставка Алгоритм_дій_при_прильоті\"></object><a id=\"wp-block-file--media-be2cbc02-c685-4d6b-8a02-e40ad46547ba\" href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/algorytm_dij_pry_pryloti.pdf\">Алгоритм_дій_при_прильоті</a><a href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/algorytm_dij_pry_pryloti.pdf\" class=\"wp-block-file__button wp-element-button\" download aria-describedby=\"wp-block-file--media-be2cbc02-c685-4d6b-8a02-e40ad46547ba\">Завантажити</a></div>\n",
+   "protected": false
+  },
+  "categories": [
+   17
+  ],
+  "_links": {
+   "self": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72198",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/post"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=72198"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 1,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72198/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 72201,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72198/revisions/72201"
+    }
+   ],
+   "wp:featuredmedia": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/72200"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media?parent=72198"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "category",
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/categories?post=72198"
+    },
+    {
+     "taxonomy": "post_tag",
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/tags?post=72198"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  },
+  "_embedded": {
+   "wp:featuredmedia": [
+    {
+     "id": 72200,
+     "date": "2026-12-14T09:00:05",
+     "slug": "thumb_498743_800_600_0_0_auto",
+     "type": "attachment",
+     "link": "https://ukrainska-gromada.gov.ua/community/algorytm-dij-pidpryyemstv-shho-postrazhdaly-vnaslidok-prylitu-informaczijna-pamyatka-dlya-subyektiv-gospodaryuvannya.html/attachment/thumb_498743_800_600_0_0_auto",
+     "title": {
+      "rendered": "thumb_498743_800_600_0_0_auto"
+     },
+     "author": 5,
+     "featured_media": 0,
+     "caption": {
+      "rendered": ""
+     },
+     "alt_text": "",
+     "media_type": "image",
+     "mime_type": "image/png",
+     "media_details": {
+      "width": 800,
+      "height": 533,
+      "file": "2026/12/thumb_498743_800_600_0_0_auto.png",
+      "filesize": 826225,
+      "sizes": {
+       "thumbnail": {
+        "width": 150,
+        "height": 150,
+        "file": "thumb_498743_800_600_0_0_auto-150x150.png",
+        "filesize": 59300,
+        "mime_type": "image/png",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72198.png"
+       },
+       "medium": {
+        "width": 300,
+        "height": 200,
+        "file": "thumb_498743_800_600_0_0_auto-300x200.png",
+        "filesize": 154875,
+        "mime_type": "image/png",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72198.png"
+       },
+       "medium_large": {
+        "width": 767,
+        "height": 511,
+        "file": "thumb_498743_800_600_0_0_auto-767x511.png",
+        "filesize": 926510,
+        "mime_type": "image/png",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72198.png"
+       },
+       "egovt_blog_thumb": {
+        "width": 560,
+        "height": 373,
+        "file": "thumb_498743_800_600_0_0_auto-560x373.png",
+        "filesize": 510589,
+        "mime_type": "image/png",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72198.png"
+       },
+       "egovt_portfolio_thumb": {
+        "width": 600,
+        "height": 400,
+        "file": "thumb_498743_800_600_0_0_auto-600x400.png",
+        "filesize": 583263,
+        "mime_type": "image/png",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72198.png"
+       },
+       "full": {
+        "file": "thumb_498743_800_600_0_0_auto.png",
+        "width": 800,
+        "height": 533,
+        "mime_type": "image/png",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72198.png"
+       }
+      },
+      "image_meta": {
+       "aperture": "0",
+       "credit": "",
+       "camera": "",
+       "caption": "",
+       "created_timestamp": "0",
+       "copyright": "",
+       "focal_length": "0",
+       "iso": "0",
+       "shutter_speed": "0",
+       "title": "",
+       "orientation": "0",
+       "keywords": [],
+       "alt": ""
+      }
+     },
+     "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72198.png",
+     "_links": {
+      "self": [
+       {
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/72200",
+        "targetHints": {
+         "allow": [
+          "GET"
+         ]
+        }
+       }
+      ],
+      "collection": [
+       {
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media"
+       }
+      ],
+      "about": [
+       {
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/attachment"
+       }
+      ],
+      "author": [
+       {
+        "embeddable": true,
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
+       }
+      ],
+      "replies": [
+       {
+        "embeddable": true,
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=72200"
+       }
+      ],
+      "wp:attached-to": [
+       {
+        "embeddable": true,
+        "post_type": "post",
+        "id": 72198,
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72198"
+       }
+      ],
+      "curies": [
+       {
+        "name": "wp",
+        "href": "https://api.w.org/{rel}",
+        "templated": true
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
+  "id": 72193,
+  "date_gmt": "2026-12-12T12:33:00",
+  "link": "https://ukrainska-gromada.gov.ua/community/u-gromadi-tryvayut-zymovi-roboty-z-ochyshhennya-dorig-i-trotuariv.html",
+  "title": {
+   "rendered": "У громаді тривають зимові роботи з очищення доріг і тротуарів"
+  },
+  "content": {
+   "rendered": "\n<p class=\"wp-block-paragraph\">У населених пунктах громади, включно місто, тривають роботи з очищення доріг і тротуарів від снігу та ожеледиці.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Комунальні служби працюють на місцях, коли місто ще спить.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Старости округів координують роботу та інформують про потреби в населених пунктах.</p>\n\n\n\n<figure class=\"wp-block-image size-full\"><img loading=\"lazy\" decoding=\"async\" width=\"864\" height=\"774\" src=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/943670212_1858072975537032_2134227933813675157_n.jpg\" alt=\"\" class=\"wp-image-72195\" srcset=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/943670212_1858072975537032_2134227933813675157_n.jpg 864w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/943670212_1858072975537032_2134227933813675157_n-300x269.jpg 300w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/943670212_1858072975537032_2134227933813675157_n-600x538.jpg 600w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/943670212_1858072975537032_2134227933813675157_n-768x688.jpg 768w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/943670212_1858072975537032_2134227933813675157_n-560x502.jpg 560w\" sizes=\"auto, (max-width: 864px) 100vw, 864px\" /></figure>\n\n\n\n<p class=\"wp-block-paragraph\">Заявки, що надійшли до кол-центру, а також у ваших коментарях прийняті та передані відповідальним службам для опрацювання.</p>\n\n\n\n<figure class=\"wp-block-image size-full\"><img loading=\"lazy\" decoding=\"async\" width=\"814\" height=\"815\" src=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/935314836_2234903550758419_5023380196529628017_n.jpg\" alt=\"\" class=\"wp-image-72196\" srcset=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/935314836_2234903550758419_5023380196529628017_n.jpg 814w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/935314836_2234903550758419_5023380196529628017_n-150x150.jpg 150w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/935314836_2234903550758419_5023380196529628017_n-300x300.jpg 300w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/935314836_2234903550758419_5023380196529628017_n-767x768.jpg 767w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/935314836_2234903550758419_5023380196529628017_n-599x600.jpg 599w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/935314836_2234903550758419_5023380196529628017_n-559x560.jpg 559w\" sizes=\"auto, (max-width: 814px) 100vw, 814px\" /></figure>\n\n\n\n<p class=\"wp-block-paragraph\">Просимо водіїв і пішоходів бути уважними та обережними на дорогах, з огляду на складні погодні умови.</p>\n",
+   "protected": false
+  },
+  "categories": [
+   17
+  ],
+  "_links": {
+   "self": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72193",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/post"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=72193"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 1,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72193/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 72197,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72193/revisions/72197"
+    }
+   ],
+   "wp:featuredmedia": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/72194"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media?parent=72193"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "category",
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/categories?post=72193"
+    },
+    {
+     "taxonomy": "post_tag",
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/tags?post=72193"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  },
+  "_embedded": {
+   "wp:featuredmedia": [
+    {
+     "id": 72194,
+     "date": "2026-12-14T08:37:40",
+     "slug": "939708544_5157234614561451_2032352626103341725_n",
+     "type": "attachment",
+     "link": "https://ukrainska-gromada.gov.ua/community/u-gromadi-tryvayut-zymovi-roboty-z-ochyshhennya-dorig-i-trotuariv.html/attachment/939708544_5157234614561451_2032352626103341725_n",
+     "title": {
+      "rendered": "939708544_5157234614561451_2032352626103341725_n"
+     },
+     "author": 5,
+     "featured_media": 0,
+     "caption": {
+      "rendered": ""
+     },
+     "alt_text": "",
+     "media_type": "image",
+     "mime_type": "image/jpeg",
+     "media_details": {
+      "width": 864,
+      "height": 817,
+      "file": "2026/12/939708544_5157234614561451_2032352626103341725_n.jpg",
+      "filesize": 236561,
+      "sizes": {
+       "medium": {
+        "width": 300,
+        "height": 284,
+        "file": "939708544_5157234614561451_2032352626103341725_n-300x284.jpg",
+        "filesize": 27386,
+        "mime_type": "image/jpeg",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72193.jpg"
+       },
+       "thumbnail": {
+        "width": 150,
+        "height": 150,
+        "file": "939708544_5157234614561451_2032352626103341725_n-150x150.jpg",
+        "filesize": 8081,
+        "mime_type": "image/jpeg",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72193.jpg"
+       },
+       "medium_large": {
+        "width": 768,
+        "height": 726,
+        "file": "939708544_5157234614561451_2032352626103341725_n-768x726.jpg",
+        "filesize": 157936,
+        "mime_type": "image/jpeg",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72193.jpg"
+       },
+       "egovt_blog_thumb": {
+        "width": 560,
+        "height": 530,
+        "file": "939708544_5157234614561451_2032352626103341725_n-560x530.jpg",
+        "filesize": 88696,
+        "mime_type": "image/jpeg",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72193.jpg"
+       },
+       "egovt_portfolio_thumb": {
+        "width": 600,
+        "height": 567,
+        "file": "939708544_5157234614561451_2032352626103341725_n-600x567.jpg",
+        "filesize": 100733,
+        "mime_type": "image/jpeg",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72193.jpg"
+       },
+       "full": {
+        "file": "939708544_5157234614561451_2032352626103341725_n.jpg",
+        "width": 864,
+        "height": 817,
+        "mime_type": "image/jpeg",
+        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72193.jpg"
+       }
+      },
+      "image_meta": {
+       "aperture": "0",
+       "credit": "",
+       "camera": "",
+       "caption": "",
+       "created_timestamp": "0",
+       "copyright": "",
+       "focal_length": "0",
+       "iso": "0",
+       "shutter_speed": "0",
+       "title": "",
+       "orientation": "0",
+       "keywords": [],
+       "alt": ""
+      }
+     },
+     "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72193.jpg",
+     "_links": {
+      "self": [
+       {
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/72194",
+        "targetHints": {
+         "allow": [
+          "GET"
+         ]
+        }
+       }
+      ],
+      "collection": [
+       {
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media"
+       }
+      ],
+      "about": [
+       {
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/attachment"
+       }
+      ],
+      "author": [
+       {
+        "embeddable": true,
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
+       }
+      ],
+      "replies": [
+       {
+        "embeddable": true,
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=72194"
+       }
+      ],
+      "wp:attached-to": [
+       {
+        "embeddable": true,
+        "post_type": "post",
+        "id": 72193,
+        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72193"
+       }
+      ],
+      "curies": [
+       {
+        "name": "wp",
+        "href": "https://api.w.org/{rel}",
+        "templated": true
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ {
   "id": 72183,
   "date_gmt": "2026-12-12T08:09:21",
   "link": "https://ukrainska-gromada.gov.ua/goverment/v-ukrayinskij-miskij-terytorialnij-gromadi-rozpochalasya-robota-z-rozrobky-misczevogo-planu-z-upravlinnya-vidhodamy.html",
@@ -4634,1171 +5479,6 @@
      "name": "wp",
      "href": "https://api.w.org/{rel}",
      "templated": true
-    }
-   ]
-  }
- },
- {
-  "id": 72013,
-  "date_gmt": "2026-11-21T11:52:13",
-  "link": "https://ukrainska-gromada.gov.ua/community/ukrayina-vidznachaye-den-gidnosti-ta-svobody.html",
-  "title": {
-   "rendered": "Україна відзначає День Гідності та Свободи"
-  },
-  "content": {
-   "rendered": "\n<p class=\"wp-block-paragraph\">21 листопада в Україні відзначають День Гідності та Свободи. Ця дата пов’язана з початком двох революцій — Помаранчевої у 2004 році та Революції Гідності у 2013 році.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Метою запровадження пам’ятної дати є утвердження в Україні ідеалів свободи і демократії, вшанування патріотизму й мужності громадян, які стали на захист демократичних цінностей, прав і свобод людини, національних інтересів держави та її європейського вибору.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Пам’ятаємо тих, хто відстоював свободу держави тоді.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Дякуємо тим, хто продовжує захищати її сьогодні.</p>\n",
-   "protected": false
-  },
-  "categories": [
-   17
-  ],
-  "_links": {
-   "self": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72013",
-     "targetHints": {
-      "allow": [
-       "GET"
-      ]
-     }
-    }
-   ],
-   "collection": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts"
-    }
-   ],
-   "about": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/post"
-    }
-   ],
-   "author": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
-    }
-   ],
-   "replies": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=72013"
-    }
-   ],
-   "version-history": [
-    {
-     "count": 1,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72013/revisions"
-    }
-   ],
-   "predecessor-version": [
-    {
-     "id": 72015,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72013/revisions/72015"
-    }
-   ],
-   "wp:featuredmedia": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/72014"
-    }
-   ],
-   "wp:attachment": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media?parent=72013"
-    }
-   ],
-   "wp:term": [
-    {
-     "taxonomy": "category",
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/categories?post=72013"
-    },
-    {
-     "taxonomy": "post_tag",
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/tags?post=72013"
-    }
-   ],
-   "curies": [
-    {
-     "name": "wp",
-     "href": "https://api.w.org/{rel}",
-     "templated": true
-    }
-   ]
-  },
-  "_embedded": {
-   "wp:featuredmedia": [
-    {
-     "id": 72014,
-     "date": "2026-11-23T13:53:01",
-     "slug": "soczialna-kampaniya-variant-5",
-     "type": "attachment",
-     "link": "https://ukrainska-gromada.gov.ua/community/ukrayina-vidznachaye-den-gidnosti-ta-svobody.html/attachment/soczialna-kampaniya-variant-5",
-     "title": {
-      "rendered": "Соціальна кампанія, варіант 5"
-     },
-     "author": 5,
-     "featured_media": 0,
-     "caption": {
-      "rendered": ""
-     },
-     "alt_text": "",
-     "media_type": "image",
-     "mime_type": "image/jpeg",
-     "media_details": {
-      "width": 702,
-      "height": 877,
-      "file": "2026/11/soczialna-kampaniya-variant-5.jpg",
-      "filesize": 122712,
-      "sizes": {
-       "medium": {
-        "file": "soczialna-kampaniya-variant-5-240x300.jpg",
-        "width": 240,
-        "height": 300,
-        "filesize": 16061,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72013.jpg"
-       },
-       "thumbnail": {
-        "file": "soczialna-kampaniya-variant-5-150x150.jpg",
-        "width": 150,
-        "height": 150,
-        "filesize": 6604,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72013.jpg"
-       },
-       "egovt_portfolio_thumb": {
-        "file": "soczialna-kampaniya-variant-5-480x600.jpg",
-        "width": 480,
-        "height": 600,
-        "filesize": 48467,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72013.jpg"
-       },
-       "egovt_blog_thumb": {
-        "file": "soczialna-kampaniya-variant-5-448x560.jpg",
-        "width": 448,
-        "height": 560,
-        "filesize": 42816,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72013.jpg"
-       },
-       "full": {
-        "file": "soczialna-kampaniya-variant-5.jpg",
-        "width": 702,
-        "height": 877,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72013.jpg"
-       }
-      },
-      "image_meta": {
-       "aperture": "0",
-       "credit": "",
-       "camera": "",
-       "caption": "",
-       "created_timestamp": "0",
-       "copyright": "",
-       "focal_length": "0",
-       "iso": "0",
-       "shutter_speed": "0",
-       "title": "",
-       "orientation": "0",
-       "keywords": [],
-       "alt": ""
-      }
-     },
-     "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72013.jpg",
-     "_links": {
-      "self": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/72014",
-        "targetHints": {
-         "allow": [
-          "GET"
-         ]
-        }
-       }
-      ],
-      "collection": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media"
-       }
-      ],
-      "about": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/attachment"
-       }
-      ],
-      "author": [
-       {
-        "embeddable": true,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
-       }
-      ],
-      "replies": [
-       {
-        "embeddable": true,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=72014"
-       }
-      ],
-      "wp:attached-to": [
-       {
-        "embeddable": true,
-        "post_type": "post",
-        "id": 72013,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72013"
-       }
-      ],
-      "curies": [
-       {
-        "name": "wp",
-        "href": "https://api.w.org/{rel}",
-        "templated": true
-       }
-      ]
-     }
-    }
-   ]
-  }
- },
- {
-  "id": 72002,
-  "date_gmt": "2026-11-21T11:20:00",
-  "link": "https://ukrainska-gromada.gov.ua/community/tryvayut-roboty-spryamovani-na-pokrashhennya-ta-stabilizacziyu-elektropostachannya.html",
-  "title": {
-   "rendered": "Тривають роботи, спрямовані на покращення та стабілізацію електропостачання"
-  },
-  "content": {
-   "rendered": "\n<p class=\"wp-block-paragraph\">У місті Українка тривають роботи, спрямовані на покращення та стабілізацію електропостачання.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Відповідно до офіційних звернень виконавчого комітету Української міської ради до <a href=\"https://www.facebook.com/koda.gov.ua?__cft__[0]=AZinCe0ul9OPC6gD1ud0TJvPz3mlEEBlFO3lcHXnPLrOTWOKxxD509jyej2T28Ma7ad4nA871pXCrC0gVFYF4A4Tv47ES8KYdU0xWmI3XQXVCgFvKpLdvRTJa5JjgCyj3lxV_0ghlVBJwxn486rBsr1IB53csyQaa80IaJnJzAaaIrMIKgKxbepEig0&amp;__tn__=-]K-R\">Київська обласна державна адміністрація</a> та <a href=\"https://www.facebook.com/dtekkrem?__cft__[0]=AZinCe0ul9OPC6gD1ud0TJvPz3mlEEBlFO3lcHXnPLrOTWOKxxD509jyej2T28Ma7ad4nA871pXCrC0gVFYF4A4Tv47ES8KYdU0xWmI3XQXVCgFvKpLdvRTJa5JjgCyj3lxV_0ghlVBJwxn486rBsr1IB53csyQaa80IaJnJzAaaIrMIKgKxbepEig0&amp;__tn__=-]K-R\">ДТЕК Київські регіональні електромережі</a> проводяться заходи з розвантаження потужностей трансформаторних підстанцій.</p>\n\n\n\n<figure class=\"wp-block-image size-large\"><img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"796\" src=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/11/916739855_1311221611150194_6603531401640701616_n-1024x796.jpg\" alt=\"\" class=\"wp-image-72004\" srcset=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/11/916739855_1311221611150194_6603531401640701616_n-1024x796.jpg 1024w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/11/916739855_1311221611150194_6603531401640701616_n-300x233.jpg 300w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/11/916739855_1311221611150194_6603531401640701616_n-767x596.jpg 767w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/11/916739855_1311221611150194_6603531401640701616_n-600x466.jpg 600w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/11/916739855_1311221611150194_6603531401640701616_n-560x435.jpg 560w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/11/916739855_1311221611150194_6603531401640701616_n.jpg 1185w\" sizes=\"auto, (max-width: 1024px) 100vw, 1024px\" /></figure>\n\n\n\n<p class=\"wp-block-paragraph\">Наразі роботи зосереджені на одних із найбільш критичних ділянок міста. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Заходи реалізуються спільно з фахівцями ДТЕК, за участі Київської обласної державної адміністрації, виконавчого комітету міської ради та КП «ПОЖ».</p>\n\n\n\n<p class=\"wp-block-paragraph\">Головна мета &#8211; це зменшити навантаження на електромережі та створити умови для більш стабільного електропостачання мешканців.</p>\n",
-   "protected": false
-  },
-  "categories": [
-   17
-  ],
-  "_links": {
-   "self": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72002",
-     "targetHints": {
-      "allow": [
-       "GET"
-      ]
-     }
-    }
-   ],
-   "collection": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts"
-    }
-   ],
-   "about": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/post"
-    }
-   ],
-   "author": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
-    }
-   ],
-   "replies": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=72002"
-    }
-   ],
-   "version-history": [
-    {
-     "count": 1,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72002/revisions"
-    }
-   ],
-   "predecessor-version": [
-    {
-     "id": 72005,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72002/revisions/72005"
-    }
-   ],
-   "wp:featuredmedia": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/72003"
-    }
-   ],
-   "wp:attachment": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media?parent=72002"
-    }
-   ],
-   "wp:term": [
-    {
-     "taxonomy": "category",
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/categories?post=72002"
-    },
-    {
-     "taxonomy": "post_tag",
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/tags?post=72002"
-    }
-   ],
-   "curies": [
-    {
-     "name": "wp",
-     "href": "https://api.w.org/{rel}",
-     "templated": true
-    }
-   ]
-  },
-  "_embedded": {
-   "wp:featuredmedia": [
-    {
-     "id": 72003,
-     "date": "2026-11-23T13:23:28",
-     "slug": "915822925_1688841206276912_1077022338175280739_n",
-     "type": "attachment",
-     "link": "https://ukrainska-gromada.gov.ua/community/tryvayut-roboty-spryamovani-na-pokrashhennya-ta-stabilizacziyu-elektropostachannya.html/attachment/915822925_1688841206276912_1077022338175280739_n",
-     "title": {
-      "rendered": "915822925_1688841206276912_1077022338175280739_n"
-     },
-     "author": 5,
-     "featured_media": 0,
-     "caption": {
-      "rendered": ""
-     },
-     "alt_text": "",
-     "media_type": "image",
-     "mime_type": "image/jpeg",
-     "media_details": {
-      "width": 1133,
-      "height": 865,
-      "file": "2026/11/915822925_1688841206276912_1077022338175280739_n.jpg",
-      "filesize": 382353,
-      "sizes": {
-       "medium": {
-        "file": "915822925_1688841206276912_1077022338175280739_n-300x229.jpg",
-        "width": 300,
-        "height": 229,
-        "filesize": 20636,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72002.jpg"
-       },
-       "large": {
-        "file": "915822925_1688841206276912_1077022338175280739_n-1024x782.jpg",
-        "width": 1024,
-        "height": 782,
-        "filesize": 210321,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72002.jpg"
-       },
-       "thumbnail": {
-        "file": "915822925_1688841206276912_1077022338175280739_n-150x150.jpg",
-        "width": 150,
-        "height": 150,
-        "filesize": 7296,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72002.jpg"
-       },
-       "medium_large": {
-        "file": "915822925_1688841206276912_1077022338175280739_n-768x586.jpg",
-        "width": 768,
-        "height": 586,
-        "filesize": 123158,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72002.jpg"
-       },
-       "egovt_portfolio_thumb": {
-        "file": "915822925_1688841206276912_1077022338175280739_n-600x458.jpg",
-        "width": 600,
-        "height": 458,
-        "filesize": 76620,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72002.jpg"
-       },
-       "egovt_blog_thumb": {
-        "file": "915822925_1688841206276912_1077022338175280739_n-560x428.jpg",
-        "width": 560,
-        "height": 428,
-        "filesize": 66833,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72002.jpg"
-       },
-       "full": {
-        "file": "915822925_1688841206276912_1077022338175280739_n.jpg",
-        "width": 1133,
-        "height": 865,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72002.jpg"
-       }
-      },
-      "image_meta": {
-       "aperture": "0",
-       "credit": "",
-       "camera": "",
-       "caption": "",
-       "created_timestamp": "0",
-       "copyright": "",
-       "focal_length": "0",
-       "iso": "0",
-       "shutter_speed": "0",
-       "title": "",
-       "orientation": "0",
-       "keywords": [],
-       "alt": ""
-      }
-     },
-     "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/72002.jpg",
-     "_links": {
-      "self": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/72003",
-        "targetHints": {
-         "allow": [
-          "GET"
-         ]
-        }
-       }
-      ],
-      "collection": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media"
-       }
-      ],
-      "about": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/attachment"
-       }
-      ],
-      "author": [
-       {
-        "embeddable": true,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
-       }
-      ],
-      "replies": [
-       {
-        "embeddable": true,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=72003"
-       }
-      ],
-      "wp:attached-to": [
-       {
-        "embeddable": true,
-        "post_type": "post",
-        "id": 72002,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72002"
-       }
-      ],
-      "curies": [
-       {
-        "name": "wp",
-        "href": "https://api.w.org/{rel}",
-        "templated": true
-       }
-      ]
-     }
-    }
-   ]
-  }
- },
- {
-  "id": 71998,
-  "date_gmt": "2026-11-20T14:15:00",
-  "link": "https://ukrainska-gromada.gov.ua/community/20-lystopada-den-zahystu-ditej.html",
-  "title": {
-   "rendered": "20 листопада &#8211;  День захисту дітей!"
-  },
-  "content": {
-   "rendered": "\n<p class=\"wp-block-paragraph\">Цьогоріч у нашій громаді цей день минає без святкових заходів. Складна ситуація з теплопостачанням, яка охопила все місто, зокрема школи та дитячі садочки, вимагає від усіх нас зосередитися на вирішенні нагальних питань.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Водночас важливо не залишати без уваги дітей, які потребують особливої підтримки.</p>\n\n\n\n<figure class=\"wp-block-image size-large\"><img loading=\"lazy\" decoding=\"async\" width=\"781\" height=\"1024\" src=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/11/916614993_2202187511175011_6335031769167966756_n-781x1024.jpg\" alt=\"\" class=\"wp-image-72000\" srcset=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/11/916614993_2202187511175011_6335031769167966756_n-781x1024.jpg 781w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/11/916614993_2202187511175011_6335031769167966756_n-229x300.jpg 229w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/11/916614993_2202187511175011_6335031769167966756_n-767x1006.jpg 767w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/11/916614993_2202187511175011_6335031769167966756_n-458x600.jpg 458w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/11/916614993_2202187511175011_6335031769167966756_n-427x560.jpg 427w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/11/916614993_2202187511175011_6335031769167966756_n.jpg 823w\" sizes=\"auto, (max-width: 781px) 100vw, 781px\" /></figure>\n\n\n\n<p class=\"wp-block-paragraph\">У межах цільової програми «Соціальна підтримка вразливих категорій населення Української міської територіальної громади на 2024–2026 роки» працівники &#8220;Центру надання соціальних послуг&#8221; Української міської ради підготували 28 дитячих «наборів тепла» підопічним сім&#8217;ям, у яких виховуються діти-сироти та діти, позбавлені батьківського піклування.</p>\n\n\n\n<p class=\"wp-block-paragraph\">До наборів увійшли термос та акумуляторний світильник. Це практичні речі, які стануть у пригоді родинам у нинішніх умовах.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Їх передадуть родинам найближчим часом.</p>\n",
-   "protected": false
-  },
-  "categories": [
-   17
-  ],
-  "_links": {
-   "self": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71998",
-     "targetHints": {
-      "allow": [
-       "GET"
-      ]
-     }
-    }
-   ],
-   "collection": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts"
-    }
-   ],
-   "about": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/post"
-    }
-   ],
-   "author": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
-    }
-   ],
-   "replies": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=71998"
-    }
-   ],
-   "version-history": [
-    {
-     "count": 1,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71998/revisions"
-    }
-   ],
-   "predecessor-version": [
-    {
-     "id": 72001,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71998/revisions/72001"
-    }
-   ],
-   "wp:featuredmedia": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/71999"
-    }
-   ],
-   "wp:attachment": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media?parent=71998"
-    }
-   ],
-   "wp:term": [
-    {
-     "taxonomy": "category",
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/categories?post=71998"
-    },
-    {
-     "taxonomy": "post_tag",
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/tags?post=71998"
-    }
-   ],
-   "curies": [
-    {
-     "name": "wp",
-     "href": "https://api.w.org/{rel}",
-     "templated": true
-    }
-   ]
-  },
-  "_embedded": {
-   "wp:featuredmedia": [
-    {
-     "id": 71999,
-     "date": "2026-11-23T13:17:22",
-     "slug": "zahyst-ditej-20",
-     "type": "attachment",
-     "link": "https://ukrainska-gromada.gov.ua/community/20-lystopada-den-zahystu-ditej.html/attachment/zahyst-ditej-20",
-     "title": {
-      "rendered": "захист дітей 20"
-     },
-     "author": 5,
-     "featured_media": 0,
-     "caption": {
-      "rendered": ""
-     },
-     "alt_text": "",
-     "media_type": "image",
-     "mime_type": "image/jpeg",
-     "media_details": {
-      "width": 350,
-      "height": 230,
-      "file": "2026/11/zahyst-ditej-20.jpg",
-      "filesize": 8061,
-      "sizes": {
-       "medium": {
-        "file": "zahyst-ditej-20-300x197.jpg",
-        "width": 300,
-        "height": 197,
-        "filesize": 9145,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71998.jpg"
-       },
-       "thumbnail": {
-        "file": "zahyst-ditej-20-150x150.jpg",
-        "width": 150,
-        "height": 150,
-        "filesize": 5364,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71998.jpg"
-       },
-       "full": {
-        "file": "zahyst-ditej-20.jpg",
-        "width": 350,
-        "height": 230,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71998.jpg"
-       }
-      },
-      "image_meta": {
-       "aperture": "0",
-       "credit": "",
-       "camera": "",
-       "caption": "",
-       "created_timestamp": "0",
-       "copyright": "",
-       "focal_length": "0",
-       "iso": "0",
-       "shutter_speed": "0",
-       "title": "",
-       "orientation": "0",
-       "keywords": [],
-       "alt": ""
-      }
-     },
-     "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71998.jpg",
-     "_links": {
-      "self": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/71999",
-        "targetHints": {
-         "allow": [
-          "GET"
-         ]
-        }
-       }
-      ],
-      "collection": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media"
-       }
-      ],
-      "about": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/attachment"
-       }
-      ],
-      "author": [
-       {
-        "embeddable": true,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
-       }
-      ],
-      "replies": [
-       {
-        "embeddable": true,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=71999"
-       }
-      ],
-      "wp:attached-to": [
-       {
-        "embeddable": true,
-        "post_type": "post",
-        "id": 71998,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71998"
-       }
-      ],
-      "curies": [
-       {
-        "name": "wp",
-        "href": "https://api.w.org/{rel}",
-        "templated": true
-       }
-      ]
-     }
-    }
-   ]
-  }
- },
- {
-  "id": 71989,
-  "date_gmt": "2026-11-18T06:56:13",
-  "link": "https://ukrainska-gromada.gov.ua/community/zyma-bez-czentralizovanogo-opalennya-yakyh-zahodiv-vzhyvayetsya.html",
-  "title": {
-   "rendered": "Зима без централізованого опалення &#8211; яких заходів вживається"
-  },
-  "content": {
-   "rendered": "\n<p class=\"wp-block-paragraph\">Ситуація із забезпеченням теплопостачання міста залишається складною. Виконавчий комітет розуміє занепокоєння мешканців і усвідомлює всі виклики, які постають перед громадою напередодні та під час опалювального сезону 2026–2027.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Міська рада та виконавчий комітет у межах своїх повноважень і наявних ресурсів вживають усіх можливих заходів для проходження зимового періоду. Водночас, триває реалізація проєкту реконструкції системи теплопостачання міста Українка за підтримки Київської обласної військової адміністрації.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Для міста за кошти резервного фонду державного бюджету придбано три блочно-модульні котельні. Наразі проводяться організаційно-технічні заходи для реалізації цього проєкту. Безпосередню організацію будівництва та визначення строків введення котелень в експлуатацію здійснює <a href=\"https://www.facebook.com/koda.gov.ua?__cft__[0]=AZiM4sNOXqXLL6wySOJz4OGPWzCicvWBNYqIwpq9xJklzVHfLwKwQfiqUhzIM2UqAVS_i9H5wrQc1x46oDCUt2Heo34k6-oqIB8Dg0X1SM4YEF6E2KEMKQOhMMmi52-_fUA5T6umcXA&amp;__tn__=-]K-R\">Київська обласна державна адміністрація</a></p>\n\n\n\n<p class=\"wp-block-paragraph\">Паралельно на рівні громади проводяться роботи, спрямовані на зменшення тепловтрат у багатоквартирних будинках, підготовку внутрішньобудинкових електромереж до підвищеного навантаження та захист інженерних комунікацій від промерзання.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Зокрема, протягом усього сезону відбувалися заходи з ремонту електрощитових, регуляції вікон у місцях загального користування (ущільнення), забезпечення належного стану дверей підвалів, покрівель, утримання внутрішньобудинкових мереж та ін.</p>\n\n\n\n<figure class=\"wp-block-image size-large\"><img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"633\" src=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/11/912515750_29097838636539544_5512539974087161382_n-1024x633.jpg\" alt=\"\" class=\"wp-image-71991\" srcset=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/11/912515750_29097838636539544_5512539974087161382_n-1024x633.jpg 1024w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/11/912515750_29097838636539544_5512539974087161382_n-300x185.jpg 300w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/11/912515750_29097838636539544_5512539974087161382_n-600x371.jpg 600w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/11/912515750_29097838636539544_5512539974087161382_n-767x474.jpg 767w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/11/912515750_29097838636539544_5512539974087161382_n-560x346.jpg 560w, https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/11/912515750_29097838636539544_5512539974087161382_n.jpg 1457w\" sizes=\"auto, (max-width: 1024px) 100vw, 1024px\" /></figure>\n\n\n\n<p class=\"wp-block-paragraph\">Спільно з ПОЖ виконано максимальний обсяг робіт, аби житлові будинки були повністю готові до прийому теплоносія. (Фото з переліком робіт за адресами додається: <a href=\"https://www.facebook.com/share/p/1ASBF6JbSB/\">https://www.facebook.com/share/p/1ASBF6JbSB/</a> ).</p>\n\n\n\n<p class=\"wp-block-paragraph\">Однак, важливо розуміти: підготовка будинку — це лише частина спільної роботи. Кожен мешканець також має попіклуватися, аби зберегти тепло у своїй оселі, подбати про здоров&#8217;я та убезпечити житло від промерзання.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Нижче зібрали практичні рекомендації, які допоможуть організувати побут у холодний період.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><img loading=\"lazy\" decoding=\"async\" height=\"16\" width=\"16\" alt=\"✔️\" src=\"https://static.xx.fbcdn.net/images/emoji.php/v9/t51/1/16/2714.png\"> Зменшуємо тепловтрати квартири</p>\n\n\n\n<p class=\"wp-block-paragraph\">Першочергове завдання — зберегти тепло, отримане від альтернативних джерел обігріву.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><img loading=\"lazy\" decoding=\"async\" height=\"16\" width=\"16\" alt=\"✔️\" src=\"https://static.xx.fbcdn.net/images/emoji.php/v9/t51/1/16/2714.png\"> Для цього варто:</p>\n\n\n\n<p class=\"wp-block-paragraph\">&#8211; перевірити щільність прилягання віконних стулок, відрегулювати фурнітуру та за потреби замінити ущільнювачі;</p>\n\n\n\n<p class=\"wp-block-paragraph\">&#8211; усунути щілини біля віконних рам, підвіконь та укосів;</p>\n\n\n\n<p class=\"wp-block-paragraph\">&#8211; встановити термозбіжну віконну плівку, яка створює додатковий повітряний прошарок;</p>\n\n\n\n<p class=\"wp-block-paragraph\">використовувати термоштори або щільні багатошарові штори;</p>\n\n\n\n<p class=\"wp-block-paragraph\">&#8211; ущільнити вхідні й балконні двері, застосувати валики від протягів та застелити підлогу килимами.</p>\n\n\n\n<p class=\"wp-block-paragraph\">У сонячні дні відкривайте штори, а після заходу сонця затуляйте їх. Не перекривайте вентиляційні канали. Регулярно короткочасно провітрюйте житло, щоб зменшити вологість і ризик появи плісняви.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><img loading=\"lazy\" decoding=\"async\" height=\"16\" width=\"16\" alt=\"✔️\" src=\"https://static.xx.fbcdn.net/images/emoji.php/v9/t51/1/16/2714.png\"> Електричний обігрів: як обрати обладнання</p>\n\n\n\n<p class=\"wp-block-paragraph\">За наявності електроенергії можна використовувати різні види електричних обігрівачів. Вибір залежить від площі приміщення, його тепловтрат і допустимого навантаження на електромережу.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Інверторні кондиціонери з функцією обігріву — теплові насоси, які за сприятливих умов забезпечують більше тепла на одиницю спожитої електроенергії, ніж звичайні електрообігрівачі. Звертайте увагу на допустиму зовнішню температуру та теплову потужність у мороз.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Електричні конвектори, зокрема з інверторним керуванням, — автоматично регулюють нагрівання відповідно до заданої температури.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Керамічні панелі та керамічні обігрівачі з електронним або інверторним регулюванням — забезпечують локальний чи загальний обігрів залежно від конструкції та потужності.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Масляні радіатори — поступово нагрівають приміщення та певний час віддають накопичене тепло після вимкнення.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Інфрачервоні обігрівачі — зігрівають поверхні та людей у зоні дії, що може бути корисним для локального обігріву.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Конвектори, керамічні панелі та масляні радіатори приблизно однаково перетворюють електроенергію на тепло. Економія залежить від температурного режиму, тепловтрат та організації локального обігріву, а не лише від назви приладу.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Обирайте справні прилади із захистом від перегрівання та терморегулятором. Не вмикайте одночасно кілька потужних приладів, особливо після відновлення електропостачання. У разі сумнівів щодо стану проводки зверніться до електрика.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><img loading=\"lazy\" decoding=\"async\" height=\"16\" width=\"16\" alt=\"✔️\" src=\"https://static.xx.fbcdn.net/images/emoji.php/v9/t51/1/16/2714.png\"> Газові пальники та обігрівачі: важливі обмеження</p>\n\n\n\n<p class=\"wp-block-paragraph\">Туристичні газові пальники та портативні плитки призначені для приготування їжі на відкритому повітрі. ДСНС застерігає від їх використання у закритих житлових приміщеннях. Не використовуйте їх для обігріву квартири.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Переносні газові обігрівачі, зокрема інфрачервоні керамічні та каталітичні, без належного відведення продуктів згоряння не є безпечним рішенням для квартир. Навіть відсутність видимого полум’я не усуває ризику утворення чадного газу, пожежі та дефіциту кисню.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Стаціонарне газове опалення можливе лише за наявності технічних і правових передумов, із професійним встановленням обладнання та належним відведенням продуктів згоряння. Самовільне встановлення газових приладів неприпустиме!</p>\n\n\n\n<p class=\"wp-block-paragraph\">У житлі з газовим обладнанням доцільно встановити автономний датчик чадного газу. Він не замінює вентиляцію та дотримання правил безпеки.</p>\n\n\n\n<p class=\"wp-block-paragraph\"> За виявлення запаху газу залиште приміщення, не користуйтеся вимикачами та з безпечного місця телефонуйте 104. За підозри на отруєння чадним газом негайно вийдіть на свіже повітря та телефонуйте 103 або 112.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><img loading=\"lazy\" decoding=\"async\" height=\"16\" width=\"16\" alt=\"✔️\" src=\"https://static.xx.fbcdn.net/images/emoji.php/v9/t51/1/16/2714.png\"> Зігріваємо людину, а не всю квартиру</p>\n\n\n\n<p class=\"wp-block-paragraph\">Індивідуальний обігрів потребує значно менше енергії, ніж нагрівання всього приміщення. Це особливо важливо під час тривалих відключень електроенергії. Використовуйте:</p>\n\n\n\n<p class=\"wp-block-paragraph\">&#8211; електроковдри та електропростирадла;</p>\n\n\n\n<p class=\"wp-block-paragraph\">пледи й накидки з підігрівом, зокрема моделі з USB-живленням;</p>\n\n\n\n<p class=\"wp-block-paragraph\">&#8211; жилети, шкарпетки та устілки з підігрівом;</p>\n\n\n\n<p class=\"wp-block-paragraph\">&#8211; акумуляторні грілки для рук, багаторазові сольові грілки.</p>\n\n\n\n<p class=\"wp-block-paragraph\"> Використовуйте нагрівальні вироби лише відповідно до інструкції. Не згинайте та не стискайте нагрівальні елементи, не використовуйте пошкоджені або вологі прилади. Перед сном вимикайте пристрої, якщо виробник прямо не дозволяє їх використання під час сну.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><img loading=\"lazy\" decoding=\"async\" height=\"16\" width=\"16\" alt=\"✔️\" src=\"https://static.xx.fbcdn.net/images/emoji.php/v9/t51/1/16/2714.png\"> Тепле ліжко та тепла кімната</p>\n\n\n\n<p class=\"wp-block-paragraph\">Оберіть одну кімнату з мінімальною кількістю зовнішніх стін та облаштуйте в ній місце для перебування і сну. Використовуйте багатошаровий одяг, термобілизну, теплі шкарпетки, зимові спальні мішки, вовняні або пухові ковдри, фланелеву постільну білизну, утеплені наматрацники та топери.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Звичайна гумова грілка з гарячою водою допоможе попередньо прогріти ліжко. Не наповнюйте її окропом, перевіряйте герметичність, використовуйте чохол та уникайте тривалого контакту зі шкірою. Перед сном грілку краще прибрати.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Не забувайте контролювати температуру в інших кімнатах, особливо там, де проходять водопровідні та каналізаційні труби. Засоби індивідуального обігріву не захищають житло від промерзання. Провітрювання кімнати обов’язкове.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><img loading=\"lazy\" decoding=\"async\" height=\"16\" width=\"16\" alt=\"✔️\" src=\"https://static.xx.fbcdn.net/images/emoji.php/v9/t51/1/16/2714.png\"> Гаряча вода та харчування</p>\n\n\n\n<p class=\"wp-block-paragraph\">Регулярне повноцінне харчування, тепла їжа та напої допомагають організму підтримувати температуру тіла. Завчасно підготуйте електричний чайник, термопот, вакуумні термоси для води та їжі, термокухлі й запас продуктів, які не потребують тривалого приготування.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Під час наявності електроенергії нагрівайте воду та зберігайте її у термосах. Термопот зручний для нагрівання значного об’єму води, але за відсутності живлення вакуумний термос зазвичай краще зберігає тепло. Не розраховуйте на звичайний павербанк для живлення чайника чи термопота.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><img loading=\"lazy\" decoding=\"async\" height=\"16\" width=\"16\" alt=\"✔️\" src=\"https://static.xx.fbcdn.net/images/emoji.php/v9/t51/1/16/2714.png\"> Особиста гігієна</p>\n\n\n\n<p class=\"wp-block-paragraph\">Портативний акумуляторний душ складається з помпи, шланга та душової лійки. Для роботи достатньо ємності з попередньо підігрітою водою. Це зручно за відсутності гарячої води або неможливості користуватися бойлером. Проводьте гігієнічні процедури у теплому приміщенні, одразу витирайтеся насухо та одягайтеся. Заряджайте помпу поза вологими зонами.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><img loading=\"lazy\" decoding=\"async\" height=\"16\" width=\"16\" alt=\"✔️\" src=\"https://static.xx.fbcdn.net/images/emoji.php/v9/t51/1/16/2714.png\"> Захищаємо житло від вологи та промерзання</p>\n\n\n\n<p class=\"wp-block-paragraph\">Тривала відсутність опалення може спричинити утворення конденсату, плісняви та пошкодження оздоблення, меблів і трубопроводів. Контролюйте температуру й вологість за допомогою термометра та гігрометра, не ставте меблі впритул до холодних зовнішніх стін, видаляйте конденсат та забезпечуйте повітрообмін.</p>\n\n\n\n<p class=\"wp-block-paragraph\">У разі загрози замерзання інженерних мереж повідомте управителя або правління ОСББ. Не втручайтеся самостійно у загальнобудинкові системи!</p>\n",
-   "protected": false
-  },
-  "categories": [
-   17
-  ],
-  "_links": {
-   "self": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71989",
-     "targetHints": {
-      "allow": [
-       "GET"
-      ]
-     }
-    }
-   ],
-   "collection": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts"
-    }
-   ],
-   "about": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/post"
-    }
-   ],
-   "author": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
-    }
-   ],
-   "replies": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=71989"
-    }
-   ],
-   "version-history": [
-    {
-     "count": 1,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71989/revisions"
-    }
-   ],
-   "predecessor-version": [
-    {
-     "id": 71992,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71989/revisions/71992"
-    }
-   ],
-   "wp:featuredmedia": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/71990"
-    }
-   ],
-   "wp:attachment": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media?parent=71989"
-    }
-   ],
-   "wp:term": [
-    {
-     "taxonomy": "category",
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/categories?post=71989"
-    },
-    {
-     "taxonomy": "post_tag",
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/tags?post=71989"
-    }
-   ],
-   "curies": [
-    {
-     "name": "wp",
-     "href": "https://api.w.org/{rel}",
-     "templated": true
-    }
-   ]
-  },
-  "_embedded": {
-   "wp:featuredmedia": [
-    {
-     "id": 71990,
-     "date": "2026-11-18T08:55:21",
-     "slug": "915318969_4728915817386940_7077327813848541103_n",
-     "type": "attachment",
-     "link": "https://ukrainska-gromada.gov.ua/community/zyma-bez-czentralizovanogo-opalennya-yakyh-zahodiv-vzhyvayetsya.html/attachment/915318969_4728915817386940_7077327813848541103_n",
-     "title": {
-      "rendered": "915318969_4728915817386940_7077327813848541103_n"
-     },
-     "author": 5,
-     "featured_media": 0,
-     "caption": {
-      "rendered": ""
-     },
-     "alt_text": "",
-     "media_type": "image",
-     "mime_type": "image/jpeg",
-     "media_details": {
-      "width": 1600,
-      "height": 901,
-      "file": "2026/11/915318969_4728915817386940_7077327813848541103_n.jpg",
-      "filesize": 184151,
-      "sizes": {
-       "medium": {
-        "file": "915318969_4728915817386940_7077327813848541103_n-300x169.jpg",
-        "width": 300,
-        "height": 169,
-        "filesize": 12508,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71989.jpg"
-       },
-       "large": {
-        "file": "915318969_4728915817386940_7077327813848541103_n-1024x577.jpg",
-        "width": 1024,
-        "height": 577,
-        "filesize": 85112,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71989.jpg"
-       },
-       "thumbnail": {
-        "file": "915318969_4728915817386940_7077327813848541103_n-150x150.jpg",
-        "width": 150,
-        "height": 150,
-        "filesize": 6804,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71989.jpg"
-       },
-       "medium_large": {
-        "file": "915318969_4728915817386940_7077327813848541103_n-768x432.jpg",
-        "width": 768,
-        "height": 432,
-        "filesize": 54114,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71989.jpg"
-       },
-       "1536x1536": {
-        "file": "915318969_4728915817386940_7077327813848541103_n-1536x865.jpg",
-        "width": 1536,
-        "height": 865,
-        "filesize": 157144,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71989.jpg"
-       },
-       "egovt_portfolio_thumb": {
-        "file": "915318969_4728915817386940_7077327813848541103_n-600x338.jpg",
-        "width": 600,
-        "height": 338,
-        "filesize": 37262,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71989.jpg"
-       },
-       "egovt_blog_thumb": {
-        "file": "915318969_4728915817386940_7077327813848541103_n-560x315.jpg",
-        "width": 560,
-        "height": 315,
-        "filesize": 33310,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71989.jpg"
-       },
-       "full": {
-        "file": "915318969_4728915817386940_7077327813848541103_n.jpg",
-        "width": 1600,
-        "height": 901,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71989.jpg"
-       }
-      },
-      "image_meta": {
-       "aperture": "0",
-       "credit": "",
-       "camera": "",
-       "caption": "",
-       "created_timestamp": "0",
-       "copyright": "",
-       "focal_length": "0",
-       "iso": "0",
-       "shutter_speed": "0",
-       "title": "",
-       "orientation": "0",
-       "keywords": [],
-       "alt": ""
-      }
-     },
-     "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71989.jpg",
-     "_links": {
-      "self": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/71990",
-        "targetHints": {
-         "allow": [
-          "GET"
-         ]
-        }
-       }
-      ],
-      "collection": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media"
-       }
-      ],
-      "about": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/attachment"
-       }
-      ],
-      "author": [
-       {
-        "embeddable": true,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
-       }
-      ],
-      "replies": [
-       {
-        "embeddable": true,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=71990"
-       }
-      ],
-      "wp:attached-to": [
-       {
-        "embeddable": true,
-        "post_type": "post",
-        "id": 71989,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71989"
-       }
-      ],
-      "curies": [
-       {
-        "name": "wp",
-        "href": "https://api.w.org/{rel}",
-        "templated": true
-       }
-      ]
-     }
-    }
-   ]
-  }
- },
- {
-  "id": 71986,
-  "date_gmt": "2026-11-18T06:51:52",
-  "link": "https://ukrainska-gromada.gov.ua/community/do-uvagy-zhyteliv-mista-ukrayinka-ta-predstavnykiv-zmi.html",
-  "title": {
-   "rendered": "До уваги жителів міста Українка та представників ЗМІ"
-  },
-  "content": {
-   "rendered": "\n<p class=\"wp-block-paragraph\">У четвер, 19-го листопада, об 11.00 відбудеться відкритий діалог із міським головою, спеціалістами відділів та управлінь міської ради, щодо стану готовності об’єктів соціально-культурного призначення, охорони здоров’я та житлового фонду до роботи в осінньо-зимовий період.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Запрошуємо до діалогу уповноважених від будинків, представників громадськості та засобів масової інформації.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Зустріч відбудеться за адресою: пл. Т. Шевченка, 1, сесійна зала.</p>\n",
-   "protected": false
-  },
-  "categories": [
-   17
-  ],
-  "_links": {
-   "self": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71986",
-     "targetHints": {
-      "allow": [
-       "GET"
-      ]
-     }
-    }
-   ],
-   "collection": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts"
-    }
-   ],
-   "about": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/post"
-    }
-   ],
-   "author": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
-    }
-   ],
-   "replies": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=71986"
-    }
-   ],
-   "version-history": [
-    {
-     "count": 1,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71986/revisions"
-    }
-   ],
-   "predecessor-version": [
-    {
-     "id": 71988,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71986/revisions/71988"
-    }
-   ],
-   "wp:featuredmedia": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/71987"
-    }
-   ],
-   "wp:attachment": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media?parent=71986"
-    }
-   ],
-   "wp:term": [
-    {
-     "taxonomy": "category",
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/categories?post=71986"
-    },
-    {
-     "taxonomy": "post_tag",
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/tags?post=71986"
-    }
-   ],
-   "curies": [
-    {
-     "name": "wp",
-     "href": "https://api.w.org/{rel}",
-     "templated": true
-    }
-   ]
-  },
-  "_embedded": {
-   "wp:featuredmedia": [
-    {
-     "id": 71987,
-     "date": "2026-11-18T08:51:43",
-     "slug": "915078934_2111389002893752_2843109467700362759_n",
-     "type": "attachment",
-     "link": "https://ukrainska-gromada.gov.ua/community/do-uvagy-zhyteliv-mista-ukrayinka-ta-predstavnykiv-zmi.html/attachment/915078934_2111389002893752_2843109467700362759_n",
-     "title": {
-      "rendered": "915078934_2111389002893752_2843109467700362759_n"
-     },
-     "author": 5,
-     "featured_media": 0,
-     "caption": {
-      "rendered": ""
-     },
-     "alt_text": "",
-     "media_type": "image",
-     "mime_type": "image/jpeg",
-     "media_details": {
-      "width": 1100,
-      "height": 717,
-      "file": "2026/11/915078934_2111389002893752_2843109467700362759_n.jpg",
-      "filesize": 118035,
-      "sizes": {
-       "medium": {
-        "file": "915078934_2111389002893752_2843109467700362759_n-300x196.jpg",
-        "width": 300,
-        "height": 196,
-        "filesize": 13794,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71986.jpg"
-       },
-       "large": {
-        "file": "915078934_2111389002893752_2843109467700362759_n-1024x667.jpg",
-        "width": 1024,
-        "height": 667,
-        "filesize": 87511,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71986.jpg"
-       },
-       "thumbnail": {
-        "file": "915078934_2111389002893752_2843109467700362759_n-150x150.jpg",
-        "width": 150,
-        "height": 150,
-        "filesize": 6829,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71986.jpg"
-       },
-       "medium_large": {
-        "file": "915078934_2111389002893752_2843109467700362759_n-768x501.jpg",
-        "width": 768,
-        "height": 501,
-        "filesize": 56616,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71986.jpg"
-       },
-       "egovt_portfolio_thumb": {
-        "file": "915078934_2111389002893752_2843109467700362759_n-600x391.jpg",
-        "width": 600,
-        "height": 391,
-        "filesize": 38648,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71986.jpg"
-       },
-       "egovt_blog_thumb": {
-        "file": "915078934_2111389002893752_2843109467700362759_n-560x365.jpg",
-        "width": 560,
-        "height": 365,
-        "filesize": 35049,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71986.jpg"
-       },
-       "full": {
-        "file": "915078934_2111389002893752_2843109467700362759_n.jpg",
-        "width": 1100,
-        "height": 717,
-        "mime_type": "image/jpeg",
-        "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71986.jpg"
-       }
-      },
-      "image_meta": {
-       "aperture": "0",
-       "credit": "",
-       "camera": "",
-       "caption": "",
-       "created_timestamp": "0",
-       "copyright": "",
-       "focal_length": "0",
-       "iso": "0",
-       "shutter_speed": "0",
-       "title": "",
-       "orientation": "0",
-       "keywords": [],
-       "alt": ""
-      }
-     },
-     "source_url": "https://raw.githubusercontent.com/i-stadnyk/ukrainka-gromada-mirror/main/img/71986.jpg",
-     "_links": {
-      "self": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media/71987",
-        "targetHints": {
-         "allow": [
-          "GET"
-         ]
-        }
-       }
-      ],
-      "collection": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media"
-       }
-      ],
-      "about": [
-       {
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/attachment"
-       }
-      ],
-      "author": [
-       {
-        "embeddable": true,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
-       }
-      ],
-      "replies": [
-       {
-        "embeddable": true,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=71987"
-       }
-      ],
-      "wp:attached-to": [
-       {
-        "embeddable": true,
-        "post_type": "post",
-        "id": 71986,
-        "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/71986"
-       }
-      ],
-      "curies": [
-       {
-        "name": "wp",
-        "href": "https://api.w.org/{rel}",
-        "templated": true
-       }
-      ]
-     }
     }
    ]
   }
