@@ -1,5 +1,90 @@
 [
  {
+  "id": 72232,
+  "date_gmt": "2026-12-17T13:32:57",
+  "link": "https://ukrainska-gromada.gov.ua/advertisements/rishennya-pro-zatverdzhennya-norm-nadannya-poslugy-z-upravlinnya-pobutovymy-vidhodamy-u-naselenyh-punktah.html",
+  "title": {
+   "rendered": "Рішення про затвердження норм надання послуги з управління побутовими відходами у населених пунктах"
+  },
+  "content": {
+   "rendered": "\n<div data-wp-interactive=\"core/file\" class=\"wp-block-file\"><object data-wp-bind--hidden=\"!state.hasPdfPreview\" hidden class=\"wp-block-file__embed\" data=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-91.pdf\" type=\"application/pdf\" style=\"width:100%;height:600px\" aria-label=\"Вставка ДОКУМЕНТ-001 (91)\"></object><a id=\"wp-block-file--media-747c092a-521c-4f8a-9501-f931cf8c48ac\" href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-91.pdf\">ДОКУМЕНТ-001 (91)</a><a href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-91.pdf\" class=\"wp-block-file__button wp-element-button\" download aria-describedby=\"wp-block-file--media-747c092a-521c-4f8a-9501-f931cf8c48ac\">Завантажити</a></div>\n\n\n\n<div data-wp-interactive=\"core/file\" class=\"wp-block-file\"><object data-wp-bind--hidden=\"!state.hasPdfPreview\" hidden class=\"wp-block-file__embed\" data=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-92-1.pdf\" type=\"application/pdf\" style=\"width:100%;height:600px\" aria-label=\"Вставка ДОКУМЕНТ-001 (92)\"></object><a id=\"wp-block-file--media-14af4c04-81b7-49e9-a2e5-1ecb8f7a0e22\" href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-92-1.pdf\">ДОКУМЕНТ-001 (92)</a><a href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/12/dokument-001-92-1.pdf\" class=\"wp-block-file__button wp-element-button\" download aria-describedby=\"wp-block-file--media-14af4c04-81b7-49e9-a2e5-1ecb8f7a0e22\">Завантажити</a></div>\n",
+   "protected": false
+  },
+  "categories": [
+   93
+  ],
+  "_links": {
+   "self": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72232",
+     "targetHints": {
+      "allow": [
+       "GET"
+      ]
+     }
+    }
+   ],
+   "collection": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts"
+    }
+   ],
+   "about": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/post"
+    }
+   ],
+   "author": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
+    }
+   ],
+   "replies": [
+    {
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=72232"
+    }
+   ],
+   "version-history": [
+    {
+     "count": 1,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72232/revisions"
+    }
+   ],
+   "predecessor-version": [
+    {
+     "id": 72236,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72232/revisions/72236"
+    }
+   ],
+   "wp:attachment": [
+    {
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media?parent=72232"
+    }
+   ],
+   "wp:term": [
+    {
+     "taxonomy": "category",
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/categories?post=72232"
+    },
+    {
+     "taxonomy": "post_tag",
+     "embeddable": true,
+     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/tags?post=72232"
+    }
+   ],
+   "curies": [
+    {
+     "name": "wp",
+     "href": "https://api.w.org/{rel}",
+     "templated": true
+    }
+   ]
+  }
+ },
+ {
   "id": 72211,
   "date_gmt": "2026-12-14T12:59:25",
   "link": "https://ukrainska-gromada.gov.ua/community/den-vshanuvannya-uchasnykiv-likvidacziyi-naslidkiv-avariyi-na-chornobylskij-aes.html",
@@ -5543,91 +5628,6 @@
      "taxonomy": "post_tag",
      "embeddable": true,
      "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/tags?post=72016"
-    }
-   ],
-   "curies": [
-    {
-     "name": "wp",
-     "href": "https://api.w.org/{rel}",
-     "templated": true
-    }
-   ]
-  }
- },
- {
-  "id": 72009,
-  "date_gmt": "2026-11-23T11:50:02",
-  "link": "https://ukrainska-gromada.gov.ua/general/informaczijni-materialy-naczionalnogo-muzeyu-revolyucziyi-gidnosti-2.html",
-  "title": {
-   "rendered": "ІНФОРМАЦІЙНІ МАТЕРІАЛИ НАЦІОНАЛЬНОГО МУЗЕЮ РЕВОЛЮЦІЇ ГІДНОСТІ"
-  },
-  "content": {
-   "rendered": "\n<div data-wp-interactive=\"core/file\" class=\"wp-block-file\"><object data-wp-bind--hidden=\"!state.hasPdfPreview\" hidden class=\"wp-block-file__embed\" data=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/11/im-uinp-2026-2.pdf\" type=\"application/pdf\" style=\"width:100%;height:600px\" aria-label=\"Вставка ІМ УІНП 2026\"></object><a id=\"wp-block-file--media-46827036-6250-4506-b615-23ad036704e7\" href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/11/im-uinp-2026-2.pdf\">ІМ УІНП 2026</a><a href=\"https://ukrainska-gromada.gov.ua/wp-content/uploads/2026/11/im-uinp-2026-2.pdf\" class=\"wp-block-file__button wp-element-button\" download aria-describedby=\"wp-block-file--media-46827036-6250-4506-b615-23ad036704e7\">Завантажити</a></div>\n",
-   "protected": false
-  },
-  "categories": [
-   92
-  ],
-  "_links": {
-   "self": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72009",
-     "targetHints": {
-      "allow": [
-       "GET"
-      ]
-     }
-    }
-   ],
-   "collection": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts"
-    }
-   ],
-   "about": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/types/post"
-    }
-   ],
-   "author": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/users/5"
-    }
-   ],
-   "replies": [
-    {
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/comments?post=72009"
-    }
-   ],
-   "version-history": [
-    {
-     "count": 1,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72009/revisions"
-    }
-   ],
-   "predecessor-version": [
-    {
-     "id": 72012,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/posts/72009/revisions/72012"
-    }
-   ],
-   "wp:attachment": [
-    {
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/media?parent=72009"
-    }
-   ],
-   "wp:term": [
-    {
-     "taxonomy": "category",
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/categories?post=72009"
-    },
-    {
-     "taxonomy": "post_tag",
-     "embeddable": true,
-     "href": "https://ukrainska-gromada.gov.ua/wp-json/wp/v2/tags?post=72009"
     }
    ],
    "curies": [
